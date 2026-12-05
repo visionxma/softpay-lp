@@ -1,0 +1,27 @@
+/* origem.css — só na prova: troca as variáveis do molde pelas do Nex (Inter, azul rgb(0,122,204), texto rgb(51,51,51),
+   espaçamento de letra do Framer −0,04/−0,03/−0,02em) e mostra tudo parado, como a captura renderizada ficou.
+   A página vestida não carrega este arquivo. */
+
+.mx-nextar-bebidas {
+  --n-titulo: "Inter", "Inter Placeholder", system-ui, sans-serif;
+  --n-sans: "Inter", "Inter Placeholder", system-ui, sans-serif;
+  --n-ls-h1: -0.04em;
+  --n-ls-h2: -0.03em;
+  --n-ls-h3: -0.02em;
+  --n-tinta: rgb(51, 51, 51);
+  --n-texto: rgb(51, 51, 51);
+  --n-cinza: rgb(113, 113, 113);
+  --n-acao: rgb(0, 122, 204);
+  --n-acao-forte: rgb(9, 103, 218);
+  --n-olho: rgb(0, 152, 249);
+  --n-sobre-acao: #ffffff;
+  --n-fundo: #ffffff;
+  --n-claro: rgb(229, 244, 255);
+  --n-linha: rgb(224, 224, 224);
+  --n-noite: rgb(51, 51, 51);
+  --n-escuro: rgb(0, 122, 204);
+  --n-sobre-escuro: #ffffff;
+}
+
+/* na captura tudo já está à vista: nada de revelar */
+.mx-nextar-bebidas .mxn--origem .mxn-rv { opacity: 1; transform: none; }

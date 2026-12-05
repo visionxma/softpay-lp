@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <!-- Consentimento (LGPD). Ligue trocando false por true — aqui e em
+         tools/template.py. Desligado, nada muda: consentimento.js sai na
+         primeira linha. Ligado, o GTM sobe em modo negado (Consent Mode v2) e o
+         Pixel fica com consent revoke até o visitante aceitar. -->
+    <script>window.SOFTPAY_CONSENTIMENTO=true;if(window.SOFTPAY_CONSENTIMENTO){window.dataLayer=window.dataLayer||[];
+    window.gtag=function(){window.dataLayer.push(arguments)};gtag('consent','default',{ad_storage:'denied',
+    ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500})}</script>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-MCJHLF3Q');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Aplicativo para Controlar Fiado no Celular | SoftPay</title>
+    <meta name="description" content="Caderneta de fiado no celular: saldo e histórico por cliente, venda fiada pelo PDV e cobrança por link de Pix no WhatsApp. Teste 7 dias grátis, sem cartão." />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <meta name="theme-color" content="#1DA1F2" />
+    <link rel="canonical" href="https://site.softpaybr.com/solucoes/controle-de-fiado/" />
+    <meta name="msvalidate.01" content="5E69B07F43190E69D262B300A28AA2EC" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="SoftPay para assistentes de IA" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="SoftPay" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://site.softpaybr.com/solucoes/controle-de-fiado/" />
+    <meta property="og:title" content="Aplicativo para Controlar Fiado no Celular | SoftPay" />
+    <meta property="og:description" content="Caderneta de fiado no celular: saldo e histórico por cliente, venda fiada pelo PDV e cobrança por link de Pix no WhatsApp. Teste 7 dias grátis, sem cartão." />
+    <meta property="og:image" content="https://site.softpaybr.com/assets/lojistas/casal-comerciantes.webp" />
+    <meta property="og:image:alt" content="Casal de comerciantes conferindo as contas no computador da loja" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aplicativo para Controlar Fiado no Celular | SoftPay" />
+    <meta name="twitter:description" content="Caderneta de fiado no celular: saldo e histórico por cliente, venda fiada pelo PDV e cobrança por link de Pix no WhatsApp. Teste 7 dias grátis, sem cartão." />
+    <meta name="twitter:image" content="https://site.softpaybr.com/assets/lojistas/casal-comerciantes.webp" />
+
+    <link rel="preload" href="/fontes/softpay-display-v1.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fontes/softpay-texto-400-v1.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="dns-prefetch" href="https://connect.facebook.net" />
+    <link rel="stylesheet" href="/sistema.css" />
+    <link rel="icon" href="/assets/icones e favicon.svg" type="image/svg+xml" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://site.softpaybr.com/#organizacao",
+          "name": "SoftPay",
+          "alternateName": [
+            "SoftPay PDV",
+            "SoftPay Brasil"
+          ],
+          "disambiguatingDescription": "Sistema de PDV e gestão para lojas brasileiras, que roda no navegador. Não tem relação com a Softpay ApS, da Dinamarca (softpay.io), que faz maquininha no celular (SoftPOS).",
+          "url": "https://site.softpaybr.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://site.softpaybr.com/assets/logo.png"
+          },
+          "description": "Sistema de gestão em nuvem para comércio: PDV, estoque, caixa, fiado, nota fiscal e loja online.",
+          "email": "suporte@softpaybr.com",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Brasil"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "@id": "https://visionxma.com/#organization",
+            "name": "VisionX",
+            "url": "https://visionxma.com/",
+            "sameAs": [
+              "https://www.instagram.com/visionx.dev/",
+              "https://www.linkedin.com/in/visionx-desenvolvedora-de-software-9b23b1373/",
+              "https://github.com/visionxma"
+            ]
+          },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "email": "suporte@softpaybr.com",
+              "telephone": "+55-99-98430-4630",
+              "availableLanguage": "pt-BR"
+            }
+          ],
+          "sameAs": [
+            "https://www.softpaybr.com/",
+            "https://www.linkedin.com/company/softpaybr/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://site.softpaybr.com/#website",
+          "url": "https://site.softpaybr.com/",
+          "name": "SoftPay",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://site.softpaybr.com/#organizacao"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://site.softpaybr.com/#softpay",
+          "name": "SoftPay",
+          "url": "https://site.softpaybr.com/",
+          "applicationCategory": "BusinessApplication",
+          "applicationSubCategory": "Sistema de gestão comercial (ERP, PDV e estoque)",
+          "operatingSystem": "Web (navegador, computador, celular e tablet)",
+          "inLanguage": "pt-BR",
+          "description": "PDV, controle de estoque, caixa, fiado, clientes, nota fiscal e loja online no mesmo sistema, com 7 dias de teste grátis.",
+          "publisher": {
+            "@id": "https://site.softpaybr.com/#organizacao"
+          },
+          "provider": {
+            "@id": "https://site.softpaybr.com/#organizacao"
+          },
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Plano Comércio",
+              "price": "69.00",
+              "priceCurrency": "BRL",
+              "description": "Valor mensal, com 7 dias de teste grátis e sem cartão de crédito.",
+              "url": "https://site.softpaybr.com/#planos",
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "name": "Plano Loja",
+              "price": "89.00",
+              "priceCurrency": "BRL",
+              "description": "Valor mensal, com 7 dias de teste grátis e sem cartão de crédito.",
+              "url": "https://site.softpaybr.com/#planos",
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "name": "Plano ERP Completo",
+              "price": "109.00",
+              "priceCurrency": "BRL",
+              "description": "Valor mensal, com 7 dias de teste grátis e sem cartão de crédito.",
+              "url": "https://site.softpaybr.com/#planos",
+              "availability": "https://schema.org/InStock"
+            }
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://site.softpaybr.com/solucoes/controle-de-fiado/#webpage",
+          "url": "https://site.softpaybr.com/solucoes/controle-de-fiado/",
+          "name": "Aplicativo para Controlar Fiado no Celular | SoftPay",
+          "description": "Caderneta de fiado no celular: saldo e histórico por cliente, venda fiada pelo PDV e cobrança por link de Pix no WhatsApp. Teste 7 dias grátis, sem cartão.",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://site.softpaybr.com/#website"
+          },
+          "about": {
+            "@id": "https://site.softpaybr.com/#softpay"
+          },
+          "datePublished": "2026-09-06",
+          "dateModified": "2026-11-02",
+          "primaryImageOfPage": "https://site.softpaybr.com/assets/lojistas/casal-comerciantes.webp"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://site.softpaybr.com/solucoes/controle-de-fiado/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://site.softpaybr.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Soluções",
+              "item": "https://site.softpaybr.com/solucoes/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Controle de fiado"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://site.softpaybr.com/solucoes/controle-de-fiado/#faq",
+          "inLanguage": "pt-BR",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Tem aplicativo para controlar fiado no celular?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tem. O SoftPay abre no navegador do celular, Android ou iPhone, sem baixar nada da loja de aplicativos. A caderneta de fiado, com saldo e histórico por cliente, já vem no plano Comércio, de R$ 69/mês, e dá para testar por 7 dias sem cartão."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Mais de uma pessoa da loja pode anotar o fiado?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pode, a partir do plano Loja, com até 3 usuários; no ERP Completo são até 10. Cada pessoa entra com o próprio acesso e todos veem o mesmo saldo. O plano Comércio tem 1 usuário."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Consigo ver quanto cada cliente me deve?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. O saldo fica no cadastro do cliente, com o histórico das compras que formam o valor — dá para mostrar na tela quando ele perguntar."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O sistema cobra o cliente automaticamente?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A partir do plano Loja, o SoftPay envia link de pagamento por Pix pelo WhatsApp. O envio é uma ação sua: não existe régua de cobrança que dispara sozinha."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dá para definir um limite de fiado por cliente?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Esse ponto não está confirmado. Se travar venda acima de um valor é importante para você, verifique com o suporte antes de contratar."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O sistema cobra juros de quem atrasa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. O saldo é o valor das compras; não há cálculo de juros nem multa por atraso."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Consigo consultar SPC ou negativar quem não paga?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. O SoftPay não consulta órgão de proteção ao crédito nem negativa ninguém. A decisão de vender a prazo continua sendo sua."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "A venda fiada baixa o estoque?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. Ela é uma venda como qualquer outra: o produto sai do estoque e o valor fica registrado como a receber."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dá para registrar fiado pelo WhatsApp?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim, a partir do plano Loja — tanto a venda fiada quanto a baixa da dívida. O bot recusa baixa maior que o saldo e responde com o valor correto."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Emite carnê ou boleto?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. A cobrança sai por link de Pix pelo WhatsApp, disponível a partir do plano Loja."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como faço para passar o caderno atual para o sistema?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O caminho prático é lançar os saldos em aberto como vendas fiadas no nome de cada cliente. O guia de fiado explica o processo."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Meta Pixel (mesmos IDs da home) -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    if (window.SOFTPAY_CONSENTIMENTO) fbq('consent', 'revoke');
+    fbq('init', '1476552610693219');
+    fbq('init', '26424939163836170');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1476552610693219&ev=PageView&noscript=1"
+    /></noscript>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCJHLF3Q"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <a class="so-leitor" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- data-topo: "sim" no alto da página (barra estendida de ponta a ponta,
+         clara: data-topo-tom), "nao" depois de rolar (cápsula), igual à home. -->
+    <nav class="nav" aria-label="Principal" data-topo="sim" data-topo-tom="claro">
+        <a class="nav__logo" href="/" aria-label="SoftPay, página inicial">
+            <img src="/assets/logo-232.png" width="232" height="84" alt="SoftPay" />
+        </a>
+
+        <div class="nav__menu">
+            <a class="nav__link" href="/solucoes/">Soluções</a>
+            <a class="nav__link" href="/segmentos/">Segmentos</a>
+            <a class="nav__link" href="/guias/">Guias</a>
+            <a class="nav__link" href="/#planos">Planos</a>
+        </div>
+
+        <div class="nav__acoes">
+            <a class="nav__link nav__entrar" href="https://www.softpaybr.com/auth">Entrar</a>
+            <a class="btn btn--acao" href="https://www.softpaybr.com/auth?ref=alexandrehen_cf9e" data-track="complete-registration">Testar grátis</a>
+            <button class="nav__hamburguer" type="button" data-gaveta-botao aria-expanded="false" aria-controls="gaveta"
+                aria-label="Abrir menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" aria-hidden="true">
+                    <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+    <script>
+        /* topo estendido × cápsula: uma escrita por quadro, só quando o estado muda */
+        (function () {
+            var nav = document.querySelector('.nav'), pedido = 0, atual = '';
+            function marcar() {
+                pedido = 0;
+                var v = window.scrollY < 8 ? 'sim' : 'nao';
+                if (v !== atual) { atual = v; nav.setAttribute('data-topo', v); }
+            }
+            window.addEventListener('scroll', function () { if (!pedido) pedido = requestAnimationFrame(marcar); }, { passive: true });
+            marcar();
+        })();
+    </script>
+
+    <div class="gaveta" id="gaveta" data-aberta="nao">
+        <a href="/solucoes/">Soluções</a>
+        <a href="/segmentos/">Segmentos</a>
+        <a href="/guias/">Guias</a>
+        <a href="/blog/">Blog</a>
+        <a href="/perguntas/">Perguntas</a>
+        <a href="/#planos">Planos</a>
+        <a href="https://www.softpaybr.com/auth">Entrar</a>
+        <a class="btn btn--acao btn--grande" href="https://www.softpaybr.com/auth?ref=alexandrehen_cf9e">Começar grátis</a>
+    </div>
+
+    <main id="conteudo" class="page">
+      <div class="shell shell--leitura">
+        <nav class="breadcrumb" aria-label="Você está aqui">
+                <ol>
+                  <li><a href="/">Início</a></li>
+                  <li><a href="/solucoes/">Soluções</a></li>
+                  <li><span aria-current="page">Controle de fiado</span></li>
+                </ol>
+              </nav>
+
+        <header class="page-header">
+          <h1 class="page-title display">Aplicativo para controlar fiado no celular</h1>
+          <p class="page-intro">O SoftPay é um aplicativo para controlar fiado que abre no navegador do celular ou do computador, sem baixar nada. Cada venda fiada fica no nome do cliente, com data, valor e saldo. A caderneta já vem no plano Comércio, de R$ 69/mês; a partir do Loja, de R$ 89/mês, o sistema manda cobrança por link de Pix no WhatsApp.</p>
+        </header>
+
+      <figure class="page-figure">
+        <img src="/assets/lojistas/casal-comerciantes.webp" width="1600" height="667" alt="Casal de comerciantes conferindo as contas no computador da loja"
+             fetchpriority="high" decoding="async" />
+      </figure>
+
+      <section class="page-section" id="o-problema">
+        <h2>O problema</h2>
+        <p>Vender fiado não é o problema. O problema é o caderno: anotação rasurada, cliente que esquece e você sem saber quanto tem para receber.</p>
+        <p>No comércio de bairro o fiado é parte do negócio — é o que mantém o cliente fiel e o que atravessa o fim do mês de muita gente. Mas o dinheiro fiado é o mais fácil de perder: não tem comprovante, depende da memória de quem anotou e some quando a folha do caderno acaba.</p>
+        <p>O efeito é silencioso. A loja vendeu, o estoque saiu, mas o dinheiro não entrou — e como não há um total visível, ninguém percebe o tamanho do buraco.</p>
+        <p>Some a isso o desconforto de cobrar alguém que você encontra na rua. É por isso que muita dívida de fiado nunca é cobrada: não por falta de controle, por falta de jeito de puxar o assunto.</p>
+      </section>
+      <section class="page-section" id="como-isso-aparece-na-sua-loja">
+        <h2>Como isso aparece na sua loja</h2>
+        <ul class="page-list">
+          <li><strong>Você não sabe o total a receber.</strong> Sabe que "tem gente devendo", não quanto.</li>
+          <li><strong>O saldo depende de uma pessoa só.</strong> Se quem anota falta, ninguém resolve nada no balcão.</li>
+          <li><strong>A conversa vira discussão.</strong> O cliente lembra de um valor, o caderno diz outro, e não há como provar.</li>
+          <li><strong>A cobrança não acontece.</strong> Você adia porque é constrangedor, e o valor envelhece.</li>
+          <li><strong>O caderno acaba.</strong> Folha rasgada, letra ilegível, página molhada — e o registro simplesmente deixa de existir.</li>
+        </ul>
+      </section>
+      <section class="page-section" id="como-o-softpay-resolve">
+        <h2>Como o SoftPay resolve</h2>
+        <h3>Cada venda no nome do cliente</h3>
+        <p>A venda fiada é registrada no cadastro do cliente, com data e valor. O saldo é do sistema, não da memória de quem estava no balcão — e qualquer pessoa da loja consegue responder.</p>
+        <h3>Histórico para consultar na hora</h3>
+        <p>Quando o cliente pergunta quanto deve, a resposta está na tela, com as compras que formam o valor. Isso encerra a discussão antes de ela começar, porque não é a sua palavra contra a dele.</p>
+        <h3>Cobrança sem constrangimento</h3>
+        <p>A partir do plano Loja, o sistema envia link de pagamento por Pix pelo WhatsApp. A cobrança deixa de depender de você puxar o assunto no balcão — que é o motivo real de tanta dívida antiga não ser cobrada.</p>
+        <h3>Ligado ao resto da loja</h3>
+        <p>A venda fiada baixa o estoque como qualquer outra e fica registrada como valor a receber, aparecendo no seu resultado. Fiado deixa de ser um controle paralelo.</p>
+        <h3>Registrar e dar baixa falando</h3>
+        <p>A partir do plano Loja, você registra uma venda fiada ou dá baixa numa dívida por mensagem ou áudio no WhatsApp. O bot recusa baixa maior que o saldo e responde com o valor certo. Veja o <a href="/solucoes/bot-whatsapp/">bot do WhatsApp</a>.</p>
+      </section>
+      <section class="page-section" id="o-que-o-controle-de-fiado-nao-faz">
+        <h2>O que o controle de fiado não faz</h2>
+        <p>É crédito que você concede com o próprio dinheiro. Vale saber o que o sistema não cobre:</p>
+        <ul class="page-list">
+          <li><strong>Não consulta SPC nem Serasa.</strong> A decisão de vender fiado continua sendo sua, baseada no que você sabe do cliente.</li>
+          <li><strong>Não negativa quem não paga.</strong> Não há qualquer integração com órgão de proteção ao crédito.</li>
+          <li><strong>Não calcula juros nem multa por atraso.</strong> O saldo é o valor das compras.</li>
+          <li><strong>Não gera carnê nem boleto.</strong> A cobrança sai por link de Pix no WhatsApp, a partir do plano Loja.</li>
+          <li><strong>Limite de crédito por cliente não está confirmado.</strong> Se você precisa travar venda acima de um valor, verifique com o suporte antes de contratar.</li>
+          <li><strong>Não cobra sozinho de tempos em tempos.</strong> O envio do link é uma ação sua, não uma régua automática.</li>
+        </ul>
+      </section>
+      <section class="page-section" id="o-tamanho-do-buraco-quando-ele-fica-visivel">
+        <h2>O tamanho do buraco, quando ele fica visível</h2>
+        <p>O primeiro efeito de sair do caderno costuma ser um susto — o total a receber quase sempre é maior do que o dono imaginava:</p>
+        <div class="page-example">
+          <span class="example-badge">Exemplo ilustrativo</span>
+          <h3>O que estava espalhado pelo caderno</h3>
+          <div class="calc">
+            <div class="calc-row">
+              <span class="calc-label">14 clientes com saldo em aberto</span>
+              <span class="calc-value">R$ 3.180,00</span>
+            </div>
+            <div class="calc-row calc-row--minus">
+              <span class="calc-label">Desses, 5 com dívida acima de 60 dias</span>
+              <span class="calc-value">R$ 1.940,00</span>
+            </div>
+            <div class="calc-row calc-row--result final">
+              <span class="calc-label">= Dinheiro seu, fora do caixa</span>
+              <span class="calc-value">R$ 3.180,00</span>
+            </div>
+          </div>
+          <p class="calc-note">Números fictícios, só para mostrar o raciocínio. A linha do meio é a que muda o comportamento: quando o vencimento fica visível, a cobrança para de ser adiada. Veja o guia <a href="/guias/como-controlar-fiado/">como controlar fiado</a>.</p>
+        </div>
+      </section>
+      <section class="page-section" id="o-que-voce-passa-a-conseguir-responder">
+        <h2>O que você passa a conseguir responder</h2>
+        <ul class="page-list">
+          <li>Quanto tenho a receber de fiado, no total?</li>
+          <li>Quem deve, quanto e desde quando?</li>
+          <li>Quais dívidas estão mais velhas?</li>
+          <li>Este cliente já pagou o que devia do mês passado?</li>
+          <li>Quanto do meu faturamento saiu a prazo?</li>
+          <li>Vale continuar vendendo fiado para esta pessoa?</li>
+        </ul>
+      </section>
+      <section class="page-section" id="em-qual-plano-esta">
+        <h2>Em qual plano está</h2>
+        <div class="table-wrap">
+          <table class="page-table">
+            <thead><tr><th>Plano</th><th>Preço</th><th>O fiado neste plano</th></tr></thead>
+            <tbody>
+            <tr><td data-rotulo="Plano">Comércio</td><td data-rotulo="Preço">R$ 69/mês</td><td data-rotulo="O fiado neste plano"><strong>Caderninho digital já aqui:</strong> saldo e histórico por cliente, venda fiada pelo PDV. 1 usuário</td></tr>
+            <tr><td data-rotulo="Plano">Loja</td><td data-rotulo="Preço">R$ 89/mês</td><td data-rotulo="O fiado neste plano">Tudo do Comércio mais <strong>cobrança por link de Pix no WhatsApp</strong> e registro pelo bot. Até 3 usuários</td></tr>
+            <tr><td data-rotulo="Plano">ERP Completo</td><td data-rotulo="Preço">R$ 109/mês</td><td data-rotulo="O fiado neste plano">Tudo da Loja mais emissão de NF-e e NFC-e. Até 10 usuários</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Todos podem ser testados por 7 dias, sem cartão de crédito. Veja os <a href="/#pricing">planos completos</a>.</p>
+      </section>
+
+      <section class="page-faq faq--split" id="perguntas">
+        <div class="faq-layout">
+          <div class="faq-aside">
+            <h2>Perguntas frequentes</h2>
+          </div>
+          <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">Tem aplicativo para controlar fiado no celular?</summary>
+            <div class="faq-answer"><p>Tem. O SoftPay abre no navegador do celular, Android ou iPhone, sem baixar nada da loja de aplicativos. A caderneta de fiado, com saldo e histórico por cliente, já vem no plano Comércio, de R$ 69/mês, e dá para testar por 7 dias sem cartão.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Mais de uma pessoa da loja pode anotar o fiado?</summary>
+            <div class="faq-answer"><p>Pode, a partir do plano Loja, com até 3 usuários; no ERP Completo são até 10. Cada pessoa entra com o próprio acesso e todos veem o mesmo saldo. O plano Comércio tem 1 usuário.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Consigo ver quanto cada cliente me deve?</summary>
+            <div class="faq-answer"><p>Sim. O saldo fica no cadastro do cliente, com o histórico das compras que formam o valor — dá para mostrar na tela quando ele perguntar.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">O sistema cobra o cliente automaticamente?</summary>
+            <div class="faq-answer"><p>A partir do plano Loja, o SoftPay envia link de pagamento por Pix pelo WhatsApp. O envio é uma ação sua: não existe régua de cobrança que dispara sozinha.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Dá para definir um limite de fiado por cliente?</summary>
+            <div class="faq-answer"><p>Esse ponto não está confirmado. Se travar venda acima de um valor é importante para você, verifique com o suporte antes de contratar.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">O sistema cobra juros de quem atrasa?</summary>
+            <div class="faq-answer"><p>Não. O saldo é o valor das compras; não há cálculo de juros nem multa por atraso.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Consigo consultar SPC ou negativar quem não paga?</summary>
+            <div class="faq-answer"><p>Não. O SoftPay não consulta órgão de proteção ao crédito nem negativa ninguém. A decisão de vender a prazo continua sendo sua.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">A venda fiada baixa o estoque?</summary>
+            <div class="faq-answer"><p>Sim. Ela é uma venda como qualquer outra: o produto sai do estoque e o valor fica registrado como a receber.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Dá para registrar fiado pelo WhatsApp?</summary>
+            <div class="faq-answer"><p>Sim, a partir do plano Loja — tanto a venda fiada quanto a baixa da dívida. O bot recusa baixa maior que o saldo e responde com o valor correto.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Emite carnê ou boleto?</summary>
+            <div class="faq-answer"><p>Não. A cobrança sai por link de Pix pelo WhatsApp, disponível a partir do plano Loja.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Como faço para passar o caderno atual para o sistema?</summary>
+            <div class="faq-answer"><p>O caminho prático é lançar os saldos em aberto como vendas fiadas no nome de cada cliente. O guia de fiado explica o processo.</p></div>
+          </details>
+          </div>
+        </div>
+      </section>
+
+        <aside class="page-cta">
+          <h2 class="display display--cartao">Descubra quanto você tem para receber</h2>
+          <p>Lance os saldos do caderno no nome de cada cliente e veja o total aparecer. Costuma ser maior do que a gente imagina. 7 dias grátis, sem cartão.</p>
+          <div class="page-cta-actions">
+            <a href="https://www.softpaybr.com/auth?ref=alexandrehen_cf9e" class="btn btn--acao btn--grande" data-track="complete-registration">Começar grátis</a>
+            <a href="https://wa.me/5599984304630?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20SoftPay." target="_blank" rel="noopener" class="btn btn--linha btn--grande" data-track="whatsapp-support">Falar com o suporte</a>
+          </div>
+          <p class="page-cta-note">7 dias grátis · sem cartão · sem fidelidade</p>
+        </aside>
+
+      <section class="page-related">
+        <h2>Continue por aqui</h2>
+        <ul class="related-grid">
+          <li><a href="/guias/como-controlar-fiado/"><strong>Como controlar fiado</strong><span>Método e cobrança</span></a></li>
+          <li><a href="/solucoes/controle-de-clientes/"><strong>Controle de clientes</strong><span>Cadastro e histórico</span></a></li>
+          <li><a href="/solucoes/sistema-pdv/"><strong>Sistema PDV</strong><span>A venda a prazo no balcão</span></a></li>
+          <li><a href="/solucoes/bot-whatsapp/"><strong>Bot do WhatsApp</strong><span>Registrar e dar baixa falando</span></a></li>
+          <li><a href="/segmentos/mercadinho/"><strong>Mercadinho</strong><span>O fiado do bairro</span></a></li>
+          <li><a href="/segmentos/loja-de-joias/"><strong>Loja de joias</strong><span>Crediário de alto valor</span></a></li>
+        </ul>
+      </section>
+
+      </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="shell">
+            <div class="rodape__grade">
+                <div class="rodape__marca">
+                    <img src="/assets/logo-claro-232.png" width="232" height="84" loading="lazy"
+                         style="height: 2rem; width: auto; margin-bottom: var(--sp-3)" alt="SoftPay" />
+                    <p class="apoio" style="color: rgba(255,255,255,0.72); max-width: 32ch">
+                        Sistema de gestão em nuvem para comércio: PDV, estoque, caixa, fiado,
+                        nota fiscal e loja online.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Soluções</h3>
+                    <ul>
+                        <li><a href="/solucoes/sistema-pdv/">Sistema PDV</a></li>
+                        <li><a href="/solucoes/sistema-de-estoque/">Estoque</a></li>
+                        <li><a href="/solucoes/controle-de-fiado/">Fiado</a></li>
+                        <li><a href="/solucoes/loja-online/">Loja online</a></li>
+                        <li><a href="/solucoes/nfe/">NF-e</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Para quem</h3>
+                    <ul>
+                        <li><a href="/segmentos/mercadinho/">Mercadinho</a></li>
+                        <li><a href="/segmentos/loja-de-roupas/">Loja de roupas</a></li>
+                        <li><a href="/segmentos/farmacia/">Farmácia</a></li>
+                        <li><a href="/segmentos/distribuidora/">Distribuidora</a></li>
+                        <li><a href="/segmentos/papelaria/">Papelaria</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Aprender</h3>
+                    <ul>
+                        <li><a href="/guias/como-sair-do-caderno/">Sair do caderno</a></li>
+                        <li><a href="/guias/como-controlar-estoque/">Controlar estoque</a></li>
+                        <li><a href="/guias/como-calcular-margem-de-lucro/">Calcular margem</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><a href="/perguntas/">Perguntas</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>SoftPay</h3>
+                    <ul>
+                        <li><a href="/sobre/">Sobre</a></li>
+                        <li><a href="/contato/">Contato</a></li>
+                        <li><a href="/termos.html">Termos</a></li>
+                        <li><a href="/privacidade.html">Privacidade</a></li>
+                        <li><a href="#cookies" data-cookies>Cookies</a></li>
+                        <li><a href="/reembolso.html">Reembolso</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rodape__base">
+                <!-- Padrão das LPs da VisionX (referência viva: o rodapé do FroX):
+                     o copyright do produto numa linha só, os contatos como ícones
+                     e a assinatura oficial da VisionX — ícone X + ©, sem CNPJ (regra de 05/10/2026). -->
+                <p class="rodape__produto">&copy; <span data-ano>2026</span> SoftPay. Todos os direitos reservados.</p>
+
+                <div class="rodape__social">
+                    <a href="https://wa.me/5599984304630" target="_blank" rel="noopener" aria-label="WhatsApp do SoftPay: (99) 98430-4630"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="16" fill="#25D366"/><path fill="#fff" d="M16.001 6.5c-5.24 0-9.5 4.26-9.5 9.5 0 1.67.44 3.3 1.28 4.74L6.5 25.5l4.9-1.26a9.46 9.46 0 0 0 4.6 1.18c5.24 0 9.5-4.26 9.5-9.5s-4.26-9.42-9.5-9.42zm0 17.3c-1.5 0-2.97-.4-4.25-1.17l-.31-.18-2.91.75.78-2.83-.2-.3a7.63 7.63 0 0 1-1.170-4.07c0-4.23 3.44-7.67 7.67-7.67s7.67 3.44 7.67 7.67-3.45 7.8-7.28 7.8zm4.26-5.74c-.23-.12-1.38-.68-1.6-.76-.21-.08-.37-.12-.52.12-.15.23-.6.76-.73.91-.13.15-.27.17-.5.06-.23-.12-.98-.36-1.87-1.15-.69-.62-1.16-1.39-1.3-1.620-.13-.23-.01-.36.1-.48.11-.11.23-.27.35-.4.12-.14.15-.24.23-.39.08-.15.04-.29-.02-.4-.06-.12-.52-1.26-.72-1.72-.19-.45-.38-.39-.52-.4-.13 0-.29-.01-.45-.01s-.4.06-.62.29c-.21.23-.82.81-.82 1.98s.84 2.29.96 2.45c.12.15 1.66 2.54 4.04 3.56.56.24 1 .39 1.34.5.56.18 1.08.15 1.48.09.45-.07 1.38-.56 1.58-1.11.2-.54.2-1 .14-1.1-.06-.1-.21-.16-.44-.28z"/></svg></a>
+                    <a href="mailto:suporte@softpaybr.com" aria-label="E-mail do SoftPay: suporte@softpaybr.com"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="16" fill="#1DA1F2"/><path fill="#fff" d="M9 11h14a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 23 21H9a1.5 1.5 0 0 1-1.5-1.5v-7A1.5 1.5 0 0 1 9 11zm.6 1.8 6.4 4.3 6.4-4.3H9.6zm13.1 6.4v-4.7l-6.3 4.2a.8.8 0 0 1-.8 0l-6.3-4.2v4.7h13.4z"/></svg></a>
+                </div>
+
+                <a class="rodape__visionx" href="https://visionxma.com/" target="_blank" rel="noopener">
+                    <svg class="rodape__x" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M3 2h5.2l4 6.1L16.4 2H21l-6.4 9.4L21.4 22h-5.2l-4.3-6.6L7.3 22H2.7l6.7-10L3 2z" fill="currentColor"/>
+                    </svg>
+                    <span>&copy; <span data-ano>2026</span> VisionX &middot; Todos os direitos reservados.</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5599984304630?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20SoftPay." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale conosco no WhatsApp">
+        <span class="whatsapp-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28" aria-hidden="true" focusable="false">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+            </svg>
+        </span>
+    </a>
+
+    <a href="https://www.softpaybr.com/auth?ref=alexandrehen_cf9e" class="float-cta" data-track="complete-registration">Começar grátis</a>
+
+    <script src="/efeitos.js" defer></script>
+    <script src="/rastreio.js" defer></script>
+    <script src="/consentimento.js" defer></script>
+</body>
+
+</html>

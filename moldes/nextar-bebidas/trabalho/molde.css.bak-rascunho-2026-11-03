@@ -1,0 +1,489 @@
+/* Molde nextar-bebidas: a página "loja de bebidas" do Nex (nextar.com.br/segmento/loja-de-bebidas, feita em Framer),
+   medida na captura de 03/11/2026 em 1440 e 390. Duas camadas neste arquivo:
+   1. `.mx-nextar-bebidas` — a COMPOSIÇÃO da referência (casca de 1216 px, grades, tamanhos de letra dos estilos do
+      Framer: h1 54/36, h2 42/28, h3 28/24, olho 20, texto 18/16, números 64). É o que a prova compara com a captura.
+   2. `.page-molde.mx-nextar-bebidas` — a página vestida: letra e cores do SoftPay e as regras da casa que vencem a
+      referência (hero cobre a tela, vãos ≤ 120/72 px, celular lado a lado sem trilho lateral, planos lado a lado
+      com a faixa do plano tocado, FAQ com 5 à vista, alvo de toque ≥ 44 px). Nada daqui entra na prova.
+   Cores e letras moram em variáveis: o padrão (SoftPay) fica em :where() com peso zero, e o origem.css da prova
+   troca pelos valores do Nex sem disputar ordem. */
+
+:where(.mx-nextar-bebidas) {
+  --n-titulo: "SoftPay Display", system-ui, sans-serif;
+  --n-sans: "SoftPay Texto", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --n-ls-h1: -0.0036em;
+  --n-ls-h2: 0.005em;
+  --n-ls-h3: 0.005em;
+  --n-tinta: #0a1a28;
+  --n-texto: #2b3b4a;
+  --n-cinza: #4d6072;
+  --n-acao: #0c5c9e;
+  --n-acao-forte: #084a81;
+  --n-olho: #0c5c9e;
+  --n-sobre-acao: #ffffff;
+  --n-fundo: #ffffff;
+  --n-claro: #e8f3fb;
+  --n-linha: #d3dee8;
+  --n-noite: #06121f;
+  --n-escuro: #0c5c9e;
+  --n-sobre-escuro: #ffffff;
+  --n-margem: 24px;
+  --n-casca: 1216px;
+}
+
+/* ============================================================== 1. composição da referência ============ */
+.mx-nextar-bebidas .mxn {
+  font-family: var(--n-sans);
+  color: var(--n-tinta);
+  background: var(--n-fundo);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+.mx-nextar-bebidas .mxn, .mx-nextar-bebidas .mxn *, .mx-nextar-bebidas .mxn *::before, .mx-nextar-bebidas .mxn *::after { box-sizing: border-box; }
+.mx-nextar-bebidas .mxn :where(h1, h2, h3, h4, p, ul, ol, li, figure, blockquote) { margin: 0; padding: 0; }
+.mx-nextar-bebidas .mxn :where(ul, ol) { list-style: none; }
+.mx-nextar-bebidas .mxn img { display: block; max-width: 100%; height: auto; }
+.mx-nextar-bebidas .mxn-casca { width: 100%; max-width: calc(var(--n-casca) + 2 * var(--n-margem)); margin-inline: auto; padding-inline: var(--n-margem); }
+.mx-nextar-bebidas .mxn-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.mx-nextar-bebidas .mxn-quadro { display: block; }
+.mx-nextar-bebidas .mxn-quadro img { width: 100%; height: 100%; }
+.mx-nextar-bebidas .mxn-ico { width: 24px; height: 24px; flex: none; }
+
+/* botões do Nex: retângulo de 8 px de raio, 48 de altura, letra 16/600 */
+.mx-nextar-bebidas .mxn-botao {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 24px; border-radius: 8px;
+  font: 600 16px/1.2 var(--n-sans); text-decoration: none; white-space: nowrap;
+  border: 1px solid var(--n-acao); color: var(--n-acao); background: transparent;
+  transition: background-color .18s ease, color .18s ease, transform .15s ease, border-color .18s ease;
+}
+.mx-nextar-bebidas .mxn-botao svg { width: 20px; height: 20px; flex: none; }
+.mx-nextar-bebidas .mxn-botao--cheio { background: var(--n-acao); color: var(--n-sobre-acao); }
+.mx-nextar-bebidas .mxn-botao:active { transform: scale(.98); }
+.mx-nextar-bebidas .mxn a:focus-visible, .mx-nextar-bebidas .mxn button:focus-visible,
+.mx-nextar-bebidas .mxn summary:focus-visible { outline: 2px solid var(--n-acao); outline-offset: 3px; }
+.mx-nextar-bebidas .mxn-botoes { display: flex; flex-wrap: wrap; gap: 16px; }
+
+/* títulos (estilos do Framer: h2 42/1.3 700, olho 20/1.5 600) */
+.mx-nextar-bebidas .mxn-olho { font: 600 20px/1.5 var(--n-sans); color: var(--n-olho); }
+.mx-nextar-bebidas .mxn-titulo {
+  font: 700 42px/1.3 var(--n-titulo); letter-spacing: var(--n-ls-h2); color: var(--n-tinta);
+}
+
+/* ---------------------------------------------------------------------------------------------- hero */
+.mx-nextar-bebidas .mxn-topo { padding-block: 128px 64px; }
+.mx-nextar-bebidas .mxn-topo__grade {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center;
+}
+.mx-nextar-bebidas .mxn-topo__texto { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; justify-items: start; }
+.mx-nextar-bebidas .mxn-h1 { font: 700 54px/1.2 var(--n-titulo); letter-spacing: var(--n-ls-h1); color: var(--n-tinta); }
+.mx-nextar-bebidas .mxn-intro { font: 500 20px/1.5 var(--n-sans); color: var(--n-texto); }
+.mx-nextar-bebidas .mxn-topo__nota { display: flex; gap: 12px; align-items: flex-start; }
+.mx-nextar-bebidas .mxn-topo__mao { font-size: 24px; line-height: 1.2; }
+.mx-nextar-bebidas .mxn-topo__nota p { display: grid; gap: 2px; font: 400 14px/1.5 var(--n-sans); color: var(--n-cinza); }
+.mx-nextar-bebidas .mxn-topo__nota strong { font: 700 16px/1.4 var(--n-sans); color: var(--n-tinta); }
+.mx-nextar-bebidas .mxn-topo__img img { width: 100%; height: auto; object-fit: contain; }
+
+/* --------------------------------------------------------------------- faixa "Recursos principais" */
+.mx-nextar-bebidas .mxn-chips { padding-block: 0 64px; }
+.mx-nextar-bebidas .mxn-chips__caixa { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.mx-nextar-bebidas .mxn-chips__titulo { font: 600 12px/1.5 var(--n-sans); color: var(--n-cinza); text-transform: uppercase; letter-spacing: .04em; }
+.mx-nextar-bebidas .mxn-chips__lista { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.mx-nextar-bebidas .mxn-chip > a, .mx-nextar-bebidas .mxn-chip > p {
+  display: flex; align-items: center; gap: 12px; height: 100%; min-height: 64px; padding: 12px 16px;
+  border: 1px solid var(--n-linha); border-radius: 8px; color: var(--n-tinta); text-decoration: none;
+  font: 600 14px/1.3 var(--n-sans);
+}
+.mx-nextar-bebidas .mxn-chip__ico { width: 32px; height: 32px; flex: none; object-fit: contain; }
+.mx-nextar-bebidas .mxn-chip__ico--vazio { border-radius: 8px; background: var(--n-claro); }
+.mx-nextar-bebidas .mxn-chip__texto { min-width: 0; }
+
+/* ----------------------------------------------------------------------------- 4 linhas alternadas */
+.mx-nextar-bebidas .mxn-linhas { padding-block: 64px 128px; }
+.mx-nextar-bebidas .mxn-linhas > .mxn-casca { display: grid; grid-template-columns: minmax(0, 1fr); gap: 128px; }
+.mx-nextar-bebidas .mxn-linha {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 104px; align-items: center;
+}
+.mx-nextar-bebidas .mxn-linha--inversa .mxn-linha__texto { order: 2; }
+.mx-nextar-bebidas .mxn-linha__texto { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; justify-items: start; }
+.mx-nextar-bebidas .mxn-linha__corpo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; font: 400 18px/1.5 var(--n-sans); color: var(--n-texto); }
+.mx-nextar-bebidas .mxn-linha__botao { margin-top: 16px; }
+.mx-nextar-bebidas .mxn-linha__arte .mxn-quadro { border-radius: 16px; overflow: clip; }
+.mx-nextar-bebidas .mxn-linha__arte img { aspect-ratio: 4 / 3; object-fit: cover; }
+.mx-nextar-bebidas .mxn-lista { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.mx-nextar-bebidas .mxn-lista li { position: relative; padding-left: 28px; }
+.mx-nextar-bebidas .mxn-lista li::before {
+  content: ""; position: absolute; left: 2px; top: .45em; width: 14px; height: 8px;
+  border-left: 2px solid var(--n-acao); border-bottom: 2px solid var(--n-acao); transform: rotate(-45deg);
+}
+.mx-nextar-bebidas .mxn-lista strong { color: var(--n-tinta); }
+
+/* ------------------------------------------------------------------------------ outros recursos */
+.mx-nextar-bebidas .mxn-outros { padding-block: 128px; background: var(--n-claro); }
+.mx-nextar-bebidas .mxn-outros__cab { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; }
+.mx-nextar-bebidas .mxn-outros__cab > div:first-child { display: grid; gap: 8px; max-width: 760px; min-width: 0; }
+.mx-nextar-bebidas .mxn-outros__acoes { display: flex; align-items: center; gap: 16px; flex: none; }
+.mx-nextar-bebidas .mxn-setas { display: flex; gap: 8px; }
+.mx-nextar-bebidas .mxn-seta {
+  display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+  border: 1px solid var(--n-linha); background: var(--n-fundo); color: var(--n-tinta); cursor: pointer;
+  transition: border-color .18s ease, color .18s ease, transform .15s ease;
+}
+.mx-nextar-bebidas .mxn-seta svg { width: 22px; height: 22px; }
+.mx-nextar-bebidas .mxn-seta:active { transform: scale(.94); }
+.mx-nextar-bebidas .mxn-seta:disabled { opacity: .4; cursor: default; }
+.mx-nextar-bebidas .mxn-seta[hidden] { display: none; }
+.mx-nextar-bebidas .mxn-cartoes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 56px; }
+.mx-nextar-bebidas .mxn-cartao {
+  display: grid; grid-template-rows: auto 1fr; background: var(--n-fundo); border-radius: 16px; overflow: clip;
+  border: 1px solid var(--n-linha);
+}
+.mx-nextar-bebidas .mxn-cartao__arte img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+.mx-nextar-bebidas .mxn-cartao__texto { display: grid; gap: 8px; align-content: start; padding: 24px 24px 32px; }
+.mx-nextar-bebidas .mxn-cartao__titulo { font: 600 28px/1.5 var(--n-titulo); letter-spacing: var(--n-ls-h3); color: var(--n-tinta); }
+.mx-nextar-bebidas .mxn-cartao__corpo { font: 400 16px/1.5 var(--n-sans); color: var(--n-texto); }
+
+/* ------------------------------------------------------------------------------------------- FAQ */
+.mx-nextar-bebidas .mxn-faq-sec { padding-block: 128px; }
+.mx-nextar-bebidas .mxn-faq-sec__grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 56px; align-items: start; }
+.mx-nextar-bebidas .mxn-faq__titulo { font: 700 42px/1.3 var(--n-titulo); letter-spacing: var(--n-ls-h2); color: var(--n-tinta); }
+.mx-nextar-bebidas .mxn-faq { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--n-linha); }
+.mx-nextar-bebidas .mxn-faq__item { border-bottom: 1px solid var(--n-linha); }
+.mx-nextar-bebidas .mxn-faq__item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0;
+  cursor: pointer; list-style: none;
+}
+.mx-nextar-bebidas .mxn-faq__item summary::-webkit-details-marker { display: none; }
+.mx-nextar-bebidas .mxn-faq__q { font: 600 18px/1.5 var(--n-sans); color: var(--n-tinta); }
+.mx-nextar-bebidas .mxn-faq__item .mxn-ico { transition: transform .2s ease; color: var(--n-acao); }
+.mx-nextar-bebidas .mxn-faq__item[open] .mxn-ico { transform: rotate(45deg); }
+.mx-nextar-bebidas .mxn-faq__a { padding: 0 40px 24px 0; font: 400 16px/1.5 var(--n-sans); color: var(--n-texto); }
+.mx-nextar-bebidas .mxn-faq__mais { display: flex; justify-content: center; margin-top: 32px; }
+
+/* ------------------------------------------------------------------------------------ depoimento */
+.mx-nextar-bebidas .mxn-depo { padding-block: 0 128px; }
+.mx-nextar-bebidas .mxn-depo__caixa {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 56px; align-items: center;
+  padding: 56px; border-radius: 24px; background: var(--n-escuro); color: var(--n-sobre-escuro);
+}
+.mx-nextar-bebidas .mxn-depo__foto { position: relative; width: 240px; }
+.mx-nextar-bebidas .mxn-depo__foto .mxn-quadro { width: 240px; height: 240px; border-radius: 50%; overflow: clip; }
+.mx-nextar-bebidas .mxn-depo__foto img { width: 100%; height: 100%; object-fit: cover; }
+.mx-nextar-bebidas .mxn-depo__texto { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; justify-items: start; }
+.mx-nextar-bebidas .mxn-depo__frase { font: 700 32px/1.3 var(--n-titulo); letter-spacing: var(--n-ls-h3); }
+.mx-nextar-bebidas .mxn-depo__nome { font: 600 20px/1.5 var(--n-sans); }
+.mx-nextar-bebidas .mxn-depo__onde { font: 400 14px/1.5 var(--n-sans); opacity: .9; }
+.mx-nextar-bebidas .mxn-depo__botao { background: var(--n-fundo); color: var(--n-tinta); border-color: var(--n-fundo); }
+
+/* --------------------------------------------------------------------------- faixa de 3 números */
+.mx-nextar-bebidas .mxn-numeros { padding-block: 72px; background: var(--n-claro); }
+.mx-nextar-bebidas .mxn-numeros__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.mx-nextar-bebidas .mxn-numero { display: grid; gap: 8px; align-content: start; }
+.mx-nextar-bebidas .mxn-numero__valor { font: 700 64px/1.2 var(--n-titulo); letter-spacing: var(--n-ls-h2); color: var(--n-acao); }
+.mx-nextar-bebidas .mxn-numero__rotulo { font: 400 18px/1.5 var(--n-sans); color: var(--n-texto); }
+.mx-nextar-bebidas .mxn-planos__faixa { display: none; }
+
+/* ------------------------------------------------------------------------------- fale com a gente */
+.mx-nextar-bebidas .mxn-contato { padding-block: 128px; }
+.mx-nextar-bebidas .mxn-contato__cab { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; justify-items: start; }
+.mx-nextar-bebidas .mxn-contato__rotulo:empty { display: none; }
+.mx-nextar-bebidas .mxn-contato__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 40px; }
+.mx-nextar-bebidas .mxn-contato__item a {
+  display: flex; gap: 16px; align-items: center; height: 100%; padding: 24px; border-radius: 16px;
+  border: 1px solid var(--n-linha); color: var(--n-tinta); text-decoration: none;
+}
+.mx-nextar-bebidas .mxn-contato__ico {
+  display: inline-grid; place-items: center; width: 48px; height: 48px; flex: none; border-radius: 12px;
+  background: var(--n-claro); color: var(--n-acao);
+}
+.mx-nextar-bebidas .mxn-contato__ico svg { width: 26px; height: 26px; }
+.mx-nextar-bebidas .mxn-contato__txt { display: grid; gap: 2px; min-width: 0; }
+.mx-nextar-bebidas .mxn-contato__titulo { font: 600 18px/1.5 var(--n-sans); }
+.mx-nextar-bebidas .mxn-contato__sub { font: 400 12px/1.5 var(--n-sans); color: var(--n-cinza); }
+
+/* ------------------------------------------------------------- referência: tablet e celular (≤ 1199 / ≤ 809) */
+@media (max-width: 1199px) {
+  .mx-nextar-bebidas .mxn-linha { gap: 56px; }
+}
+@media (max-width: 809px) {
+  .mx-nextar-bebidas .mxn-h1 { font-size: 36px; }
+  .mx-nextar-bebidas .mxn-titulo, .mx-nextar-bebidas .mxn-faq__titulo { font-size: 28px; }
+  .mx-nextar-bebidas .mxn-cartao__titulo { font-size: 24px; }
+  .mx-nextar-bebidas .mxn-topo { padding-block: 104px 48px; }
+  .mx-nextar-bebidas .mxn-topo__grade, .mx-nextar-bebidas .mxn-linha,
+  .mx-nextar-bebidas .mxn-faq-sec__grade, .mx-nextar-bebidas .mxn-depo__caixa { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .mx-nextar-bebidas .mxn-linha--inversa .mxn-linha__texto { order: 0; }
+  .mx-nextar-bebidas .mxn-chips__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .mx-nextar-bebidas .mxn-linhas { padding-block: 32px 72px; }
+  .mx-nextar-bebidas .mxn-linhas > .mxn-casca { gap: 72px; }
+  .mx-nextar-bebidas .mxn-outros, .mx-nextar-bebidas .mxn-faq-sec, .mx-nextar-bebidas .mxn-contato { padding-block: 72px; }
+  .mx-nextar-bebidas .mxn-outros__cab { display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; }
+  .mx-nextar-bebidas .mxn-cartoes { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 32px; }
+  .mx-nextar-bebidas .mxn-depo { padding-block: 0 72px; }
+  .mx-nextar-bebidas .mxn-depo__caixa { padding: 32px 24px; justify-items: center; text-align: center; }
+  .mx-nextar-bebidas .mxn-depo__texto { justify-items: center; }
+  .mx-nextar-bebidas .mxn-depo__foto, .mx-nextar-bebidas .mxn-depo__foto .mxn-quadro { width: 160px; height: 160px; }
+  .mx-nextar-bebidas .mxn-depo__frase { font-size: 24px; }
+  .mx-nextar-bebidas .mxn-numeros__lista { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .mx-nextar-bebidas .mxn-numero__valor { font-size: 48px; }
+  .mx-nextar-bebidas .mxn-contato__lista { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
+
+/* ============================================================ 2. página vestida (SoftPay) ============ */
+.page-molde.mx-nextar-bebidas { overflow-wrap: anywhere; background: var(--n-fundo); }
+.page-molde.mx-nextar-bebidas .mxn :is(h1, h2, h3) { text-wrap: balance; }
+.page-molde.mx-nextar-bebidas .mxn p { text-wrap: pretty; }
+@media (hover: hover) and (pointer: fine) {
+  .page-molde.mx-nextar-bebidas .mxn-botao:hover { transform: translateY(-1px); }
+  .page-molde.mx-nextar-bebidas .mxn-botao--cheio:hover { background: var(--n-acao-forte); border-color: var(--n-acao-forte); }
+  .page-molde.mx-nextar-bebidas .mxn-botao--contorno:hover { background: var(--n-claro); }
+  .page-molde.mx-nextar-bebidas .mxn-depo__botao:hover { background: var(--n-claro); border-color: var(--n-claro); }
+  .page-molde.mx-nextar-bebidas .mxn-seta:not(:disabled):hover { border-color: var(--n-acao); color: var(--n-acao); }
+  .page-molde.mx-nextar-bebidas .mxn-chip > a:hover { border-color: var(--n-acao); transform: translateY(-2px); }
+  .page-molde.mx-nextar-bebidas .mxn-faq__item summary:hover .mxn-faq__q { color: var(--n-acao); }
+  .page-molde.mx-nextar-bebidas .mxn-contato__item a:hover { border-color: var(--n-acao); transform: translateY(-2px); }
+  .page-molde.mx-nextar-bebidas .mxn-rel__lista a:hover { border-color: var(--n-acao); transform: translateY(-2px); }
+}
+.page-molde.mx-nextar-bebidas .mxn-chip > a,
+.page-molde.mx-nextar-bebidas .mxn-contato__item a { transition: border-color .18s ease, transform .15s ease; }
+.page-molde.mx-nextar-bebidas .mxn-chip > a:active,
+.page-molde.mx-nextar-bebidas .mxn-contato__item a:active,
+.page-molde.mx-nextar-bebidas .mxn-rel__lista a:active { transform: scale(.98); }
+
+/* hero: cobre a tela inteira abaixo do cabeçalho fixo do chassi (84 px); a sobra se divide entre os vãos */
+.page-molde.mx-nextar-bebidas .mxn-topo {
+  min-height: 100svh; display: grid; align-content: space-evenly;
+  padding-block: calc(84px + clamp(16px, 8px + 2vw, 40px)) clamp(24px, 16px + 2vw, 48px);
+  background: linear-gradient(180deg, var(--n-fundo) 0%, var(--n-claro) 100%);
+}
+.page-molde.mx-nextar-bebidas .mxn-trilha {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font: 500 14px/1.4 var(--n-sans); color: var(--n-cinza);
+}
+.page-molde.mx-nextar-bebidas .mxn-trilha a { color: var(--n-cinza); text-decoration: none; display: inline-flex; align-items: center; min-height: 32px; }
+.page-molde.mx-nextar-bebidas .mxn-trilha a:hover { color: var(--n-acao); text-decoration: underline; }
+.page-molde.mx-nextar-bebidas .mxn-trilha [aria-current] { color: var(--n-tinta); font-weight: 600; }
+.page-molde.mx-nextar-bebidas .mxn-topo__texto { gap: 20px; }
+.page-molde.mx-nextar-bebidas .mxn-h1 { font-size: clamp(36px, 28.67px + 2.04vw, 58px); line-height: 1.08; }
+.page-molde.mx-nextar-bebidas .mxn-intro { font-size: clamp(17px, 16px + .28vw, 20px); font-weight: 400; color: var(--n-texto); max-width: 34em; }
+.page-molde.mx-nextar-bebidas .mxn-topo .mxn-botoes > * { flex: 1 1 9rem; max-width: 14rem; }
+.page-molde.mx-nextar-bebidas .mxn-topo__nota {
+  padding: 12px 16px; border-radius: 12px; border: 1px solid var(--n-linha); background: rgba(255,255,255,.7);
+}
+.page-molde.mx-nextar-bebidas .mxn-topo__img img { filter: drop-shadow(0 30px 40px rgba(6,18,31,.18)); }
+
+.page-molde.mx-nextar-bebidas .mxn-chips { padding-block: 40px 0; }
+.page-molde.mx-nextar-bebidas .mxn-chip__ico { width: 40px; height: 40px; }
+.page-molde.mx-nextar-bebidas .mxn-chip > a { font-size: 15px; }
+
+.page-molde.mx-nextar-bebidas .mxn-linhas { padding-block: 120px; }
+.page-molde.mx-nextar-bebidas .mxn-linhas > .mxn-casca { gap: 120px; }
+.page-molde.mx-nextar-bebidas .mxn-linha__arte .mxn-quadro { box-shadow: 0 24px 60px -30px rgba(6,18,31,.45); }
+.page-molde.mx-nextar-bebidas .mxn-linha__arte.is-retrato { display: grid; place-items: center; }
+.page-molde.mx-nextar-bebidas .mxn-linha__arte.is-retrato .mxn-quadro { width: min(100%, 360px); border-radius: 24px; }
+.page-molde.mx-nextar-bebidas .mxn-linha__arte.is-retrato img { aspect-ratio: 1268 / 1690; object-fit: contain; }
+.page-molde.mx-nextar-bebidas .mxn-linha__corpo p a { color: var(--n-acao); }
+
+/* outros recursos: no computador, trilho que rola (overflow-x + encaixe) com 3 cartões à vista e setas */
+.page-molde.mx-nextar-bebidas .mxn-outros { padding-block: 120px; }
+.page-molde.mx-nextar-bebidas .mxn-cartao__arte { background: var(--n-claro); padding: 20px 20px 0; }
+.page-molde.mx-nextar-bebidas .mxn-cartao__arte img { border-radius: 10px 10px 0 0; box-shadow: 0 12px 30px -16px rgba(6,18,31,.4); }
+.page-molde.mx-nextar-bebidas .mxn-cartao__titulo { font-size: clamp(20px, 17px + .8vw, 26px); line-height: 1.25; }
+
+.page-molde.mx-nextar-bebidas .mxn-faq-sec { padding-block: 120px; }
+.page-molde.mx-nextar-bebidas .mxn-faq.is-recolhido .mxn-faq__extra { display: none; }
+.page-molde.mx-nextar-bebidas .mxn-faq__mais[hidden] { display: none; }
+.page-molde.mx-nextar-bebidas .mxn-faq__a a { color: var(--n-acao); }
+
+.page-molde.mx-nextar-bebidas .mxn-depo { padding-block: 0 120px; }
+.page-molde.mx-nextar-bebidas .mxn-depo__caixa {
+  background: linear-gradient(135deg, #1467ab 0%, var(--n-acao) 45%, var(--n-acao-forte) 100%);
+}
+.page-molde.mx-nextar-bebidas .mxn-depo__foto .mxn-quadro { box-shadow: 0 0 0 6px rgba(255,255,255,.18); }
+.page-molde.mx-nextar-bebidas .mxn-depo__video { display: block; width: 100%; aspect-ratio: 9 / 16; max-height: 70svh; border-radius: 16px; background: #000; }
+.page-molde.mx-nextar-bebidas .mxn-depo__video[hidden] { display: none; }
+.page-molde.mx-nextar-bebidas .mxn-depo__caixa.is-video .mxn-depo__foto .mxn-quadro { display: none; }
+.page-molde.mx-nextar-bebidas .mxn-depo__botao { color: var(--n-acao-forte); }
+
+/* planos no lugar dos números: cabeçalho, 3 preços grandes com o plano e para quem é */
+.page-molde.mx-nextar-bebidas .mxn-numeros { padding-block: 120px; }
+.page-molde.mx-nextar-bebidas .mxn-numeros__cab { display: grid; gap: 12px; max-width: 760px; margin-bottom: 48px; }
+.page-molde.mx-nextar-bebidas .mxn-numeros__sub { font: 400 18px/1.5 var(--n-sans); color: var(--n-texto); }
+.page-molde.mx-nextar-bebidas .mxn-numeros__sub a { color: var(--n-acao); font-weight: 600; }
+.page-molde.mx-nextar-bebidas .mxn-numero {
+  padding: 32px 28px; border-radius: 16px; background: var(--n-fundo); border: 1px solid var(--n-linha);
+}
+.page-molde.mx-nextar-bebidas .mxn-numero.is-destaque { border-color: var(--n-acao); box-shadow: 0 0 0 1px var(--n-acao), 0 24px 50px -28px rgba(12,92,158,.55); }
+.page-molde.mx-nextar-bebidas .mxn-numero__valor { font-size: clamp(30px, 22px + 2.2vw, 56px); color: var(--n-acao); }
+.page-molde.mx-nextar-bebidas .mxn-numero__rotulo { font: 700 20px/1.3 var(--n-titulo); color: var(--n-tinta); }
+.page-molde.mx-nextar-bebidas .mxn-numero__desc { font: 400 16px/1.5 var(--n-sans); color: var(--n-texto); }
+
+/* fale com a gente + continue por aqui */
+.page-molde.mx-nextar-bebidas .mxn-contato { padding-block: 120px; }
+.page-molde.mx-nextar-bebidas .mxn-contato__cab > p { font: 400 18px/1.5 var(--n-sans); color: var(--n-texto); max-width: 40em; }
+.page-molde.mx-nextar-bebidas .mxn-contato__cab .mxn-botoes { margin-top: 8px; }
+.page-molde.mx-nextar-bebidas .mxn-contato__cab .mxn-botoes > * { flex: 1 1 9rem; max-width: 14rem; }
+.page-molde.mx-nextar-bebidas .mxn-contato__rotulo { margin-top: 56px; font: 600 20px/1.5 var(--n-sans); color: var(--n-olho); }
+.page-molde.mx-nextar-bebidas .mxn-contato__lista { margin-top: 16px; }
+.page-molde.mx-nextar-bebidas .mxn-contato__sub { font-size: 14px; }
+.page-molde.mx-nextar-bebidas .mxn-rel { margin-top: 72px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.page-molde.mx-nextar-bebidas .mxn-rel__titulo { font: 700 28px/1.25 var(--n-titulo); color: var(--n-tinta); }
+.page-molde.mx-nextar-bebidas .mxn-rel__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.page-molde.mx-nextar-bebidas .mxn-rel__lista a {
+  display: grid; gap: 4px; height: 100%; min-height: 44px; padding: 16px 18px; border-radius: 12px;
+  border: 1px solid var(--n-linha); color: var(--n-tinta); text-decoration: none;
+  transition: border-color .18s ease, transform .15s ease;
+}
+.page-molde.mx-nextar-bebidas .mxn-rel__lista strong { font-weight: 600; }
+.page-molde.mx-nextar-bebidas .mxn-rel__lista span { color: var(--n-cinza); font-size: 15px; line-height: 1.45; }
+.page-molde.mx-nextar-bebidas .mxn-rel__lista span:empty { display: none; }
+
+/* revelar ao entrar na tela (o molde.js marca .mxn-rv e liga .is-visto; sem JS, tudo aparece) */
+.page-molde.mx-nextar-bebidas .mxn.js-ok .mxn-rv:not(.is-visto) { opacity: 0; transform: translateY(16px); }
+.page-molde.mx-nextar-bebidas .mxn.js-ok .mxn-rv {
+  transition: opacity .4s cubic-bezier(.22,1,.36,1), transform .4s cubic-bezier(.22,1,.36,1);
+  transition-delay: calc(var(--rv-i, 0) * 60ms);
+}
+
+/* ---------------------------------------------------------------------------- vestida: celular */
+@media (max-width: 47.99rem) {
+  .page-molde.mx-nextar-bebidas .mxn-topo__grade { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .page-molde.mx-nextar-bebidas .mxn-topo__img { width: min(100%, 420px); margin-inline: auto; }
+
+  /* fichas: 3 colunas × 2, ícone em cima e nome embaixo */
+  .page-molde.mx-nextar-bebidas .mxn-chips { padding-block: 32px 0; }
+  .page-molde.mx-nextar-bebidas .mxn-chips__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .page-molde.mx-nextar-bebidas .mxn-chip > a {
+    flex-direction: column; justify-content: center; text-align: center; gap: 6px; padding: 10px 6px; min-height: 88px;
+    font-size: 13px; line-height: 1.2; overflow-wrap: normal; hyphens: auto;
+  }
+  .page-molde.mx-nextar-bebidas .mxn-chip__ico { width: 32px; height: 32px; }
+
+  /* linhas: a mesma foto do computador em cima, inteira, e o texto embaixo */
+  .page-molde.mx-nextar-bebidas .mxn-linhas { padding-block: 64px; }
+  .page-molde.mx-nextar-bebidas .mxn-linhas > .mxn-casca { gap: 56px; }
+  .page-molde.mx-nextar-bebidas .mxn-linha { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .page-molde.mx-nextar-bebidas .mxn-linha__arte { order: -1; }
+  .page-molde.mx-nextar-bebidas .mxn-linha__arte img { aspect-ratio: 16 / 9; }
+  .page-molde.mx-nextar-bebidas .mxn-linha__arte.is-retrato .mxn-quadro { width: min(62%, 240px); }
+  .page-molde.mx-nextar-bebidas .mxn-linha__arte.is-retrato img { aspect-ratio: 1268 / 1690; }
+  .page-molde.mx-nextar-bebidas .mxn-olho { font-size: 16px; }
+  .page-molde.mx-nextar-bebidas .mxn-linha__corpo { font-size: 16px; }
+  .page-molde.mx-nextar-bebidas .mxn-linha__botao { margin-top: 4px; }
+
+  /* outros recursos: 2 colunas de cartões, sem setas (nenhuma rolagem lateral no celular) */
+  .page-molde.mx-nextar-bebidas .mxn-outros { padding-block: 64px; }
+  .page-molde.mx-nextar-bebidas .mxn-outros__acoes .mxn-setas { display: none; }
+  .page-molde.mx-nextar-bebidas .mxn-cartoes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 28px; }
+  .page-molde.mx-nextar-bebidas .mxn-cartao:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .page-molde.mx-nextar-bebidas .mxn-cartao:last-child:nth-child(odd) .mxn-cartao__arte img { aspect-ratio: 16 / 7; }
+  .page-molde.mx-nextar-bebidas .mxn-cartao__arte { padding: 10px 10px 0; }
+  .page-molde.mx-nextar-bebidas .mxn-cartao__texto { padding: 14px 12px 16px; gap: 6px; }
+  .page-molde.mx-nextar-bebidas .mxn-cartao__titulo { font-size: 17px; line-height: 1.25; }
+  .page-molde.mx-nextar-bebidas .mxn-cartao__corpo { font-size: 14px; line-height: 1.45; }
+
+  .page-molde.mx-nextar-bebidas .mxn-faq-sec { padding-block: 64px; }
+  .page-molde.mx-nextar-bebidas .mxn-faq-sec__grade { gap: 20px; }
+  .page-molde.mx-nextar-bebidas .mxn-faq__item summary { padding: 18px 0; min-height: 44px; }
+  .page-molde.mx-nextar-bebidas .mxn-faq__q { font-size: 17px; }
+  .page-molde.mx-nextar-bebidas .mxn-faq__a { padding-right: 0; }
+
+  /* depoimento: foto ao lado do nome, frase e botão embaixo */
+  .page-molde.mx-nextar-bebidas .mxn-depo { padding-block: 0 64px; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__caixa {
+    grid-template-columns: auto minmax(0, 1fr); gap: 16px 18px; padding: 24px 20px; justify-items: start; text-align: left; align-items: center;
+  }
+  .page-molde.mx-nextar-bebidas .mxn-depo__foto, .page-molde.mx-nextar-bebidas .mxn-depo__foto .mxn-quadro { width: 88px; height: 88px; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__texto { display: contents; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__frase { grid-column: 1 / -1; grid-row: 2; font-size: 22px; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__caixa figcaption { grid-column: 2; grid-row: 1; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__botao { grid-column: 1 / -1; grid-row: 3; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__caixa.is-video .mxn-depo__foto { grid-column: 1 / -1; width: 100%; height: auto; }
+
+  /* planos: os 3 lado a lado (preço + plano) + a faixa do plano tocado na largura toda */
+  .page-molde.mx-nextar-bebidas .mxn-numeros { padding-block: 64px; }
+  .page-molde.mx-nextar-bebidas .mxn-numeros__cab { margin-bottom: 28px; }
+  .page-molde.mx-nextar-bebidas .mxn-numeros__sub { font-size: 16px; }
+  .page-molde.mx-nextar-bebidas .mxn-numeros__lista { grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr) minmax(0, 1fr); gap: 6px; }
+  .page-molde.mx-nextar-bebidas .mxn-numero { padding: 16px 8px; text-align: center; border-radius: 12px; gap: 4px; cursor: pointer; }
+  .page-molde.mx-nextar-bebidas .mxn-numero__valor { font-size: clamp(19px, 13px + 1.7vw, 24px); }
+  .page-molde.mx-nextar-bebidas .mxn-numero__rotulo { font-size: 14px; line-height: 1.2; }
+  .page-molde.mx-nextar-bebidas .mxn-numeros.is-pronto .mxn-numero__desc { display: none; }
+  .page-molde.mx-nextar-bebidas .mxn-numero__desc { font-size: 13px; line-height: 1.4; text-align: left; }
+  .page-molde.mx-nextar-bebidas .mxn-numero.is-escolhido { border-color: var(--n-acao); box-shadow: 0 0 0 1px var(--n-acao); }
+  .page-molde.mx-nextar-bebidas .mxn-numero.is-destaque:not(.is-escolhido) { box-shadow: none; border-color: var(--n-linha); }
+  .page-molde.mx-nextar-bebidas .mxn-numeros.is-pronto .mxn-planos__faixa {
+    display: block; margin-top: 10px; padding: 14px 16px 16px; border-radius: 12px; background: var(--n-fundo); border: 1px solid var(--n-linha);
+  }
+  .page-molde.mx-nextar-bebidas .mxn-planos__escolha { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr) minmax(0, 1fr); gap: 6px; }
+  .page-molde.mx-nextar-bebidas .mxn-planos__opcao {
+    min-height: 44px; border-radius: 50px; border: 1px solid var(--n-linha); background: var(--n-fundo);
+    font: 600 13px/1.1 var(--n-sans); color: var(--n-tinta); cursor: pointer; padding: 0 6px;
+  }
+  .page-molde.mx-nextar-bebidas .mxn-planos__opcao.is-ativo { background: var(--n-acao); border-color: var(--n-acao); color: var(--n-sobre-acao); }
+  .page-molde.mx-nextar-bebidas .mxn-planos__texto { margin-top: 12px; color: var(--n-texto); font-size: 15px; line-height: 1.5; }
+
+  /* contato: 3 cartões lado a lado, ícone em cima; relacionados em 2 colunas */
+  .page-molde.mx-nextar-bebidas .mxn-contato { padding-block: 64px; }
+  .page-molde.mx-nextar-bebidas .mxn-contato__rotulo { margin-top: 36px; font-size: 16px; }
+  .page-molde.mx-nextar-bebidas .mxn-contato__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .page-molde.mx-nextar-bebidas .mxn-contato__item a {
+    flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px 10px; border-radius: 12px;
+  }
+  .page-molde.mx-nextar-bebidas .mxn-contato__ico { width: 40px; height: 40px; }
+  .page-molde.mx-nextar-bebidas .mxn-contato__titulo { font-size: 14px; line-height: 1.25; overflow-wrap: normal; }
+  .page-molde.mx-nextar-bebidas .mxn-contato__sub { font-size: 13px; line-height: 1.35; }
+  .page-molde.mx-nextar-bebidas .mxn-rel { margin-top: 48px; }
+  .page-molde.mx-nextar-bebidas .mxn-rel__titulo { font-size: 24px; }
+  .page-molde.mx-nextar-bebidas .mxn-rel__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .page-molde.mx-nextar-bebidas .mxn-rel__lista a { padding: 12px; }
+  .page-molde.mx-nextar-bebidas .mxn-rel__lista strong { font-size: 15px; line-height: 1.3; }
+  .page-molde.mx-nextar-bebidas .mxn-rel__lista span { font-size: 13px; line-height: 1.4; }
+}
+
+/* ------------------------------------------------------------------------ vestida: tablet */
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .page-molde.mx-nextar-bebidas .mxn-topo__grade { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; }
+  .page-molde.mx-nextar-bebidas .mxn-chips__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .page-molde.mx-nextar-bebidas .mxn-linha { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
+  .page-molde.mx-nextar-bebidas .mxn-linha--inversa .mxn-linha__texto { order: 2; }
+  .page-molde.mx-nextar-bebidas .mxn-titulo { font-size: 34px; }
+  .page-molde.mx-nextar-bebidas .mxn-cartoes { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .page-molde.mx-nextar-bebidas .mxn-outros__acoes .mxn-setas { display: none; }
+  .page-molde.mx-nextar-bebidas .mxn-cartao__corpo { font-size: 15px; }
+  .page-molde.mx-nextar-bebidas .mxn-faq-sec__grade { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__caixa { grid-template-columns: auto minmax(0, 1fr); gap: 32px; padding: 40px; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__foto, .page-molde.mx-nextar-bebidas .mxn-depo__foto .mxn-quadro { width: 180px; height: 180px; }
+  .page-molde.mx-nextar-bebidas .mxn-numero { padding: 24px 18px; }
+  .page-molde.mx-nextar-bebidas .mxn-rel__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ------------------------------------------------------------------------ vestida: computador */
+@media (min-width: 64rem) {
+  /* trilho de "Outros recursos": 3 cartões à vista e a ponta do 4º na borda; o próprio trilho rola, com encaixe */
+  .page-molde.mx-nextar-bebidas .mxn-cartoes {
+    grid-auto-flow: column; grid-template-columns: none;
+    grid-auto-columns: calc((100% - 2 * 32px) / 3 - 24px);
+    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+  .page-molde.mx-nextar-bebidas .mxn-cartoes::-webkit-scrollbar { display: none; }
+  .page-molde.mx-nextar-bebidas .mxn-cartao { scroll-snap-align: start; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__foto, .page-molde.mx-nextar-bebidas .mxn-depo__foto .mxn-quadro { width: 260px; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__foto .mxn-quadro { height: 260px; }
+  .page-molde.mx-nextar-bebidas .mxn-depo__caixa.is-video .mxn-depo__foto { width: 300px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-molde.mx-nextar-bebidas .mxn.js-ok .mxn-rv:not(.is-visto) { transform: none; }
+  .page-molde.mx-nextar-bebidas .mxn.js-ok .mxn-rv { transition-duration: .2s; transition-property: opacity; }
+  .page-molde.mx-nextar-bebidas .mxn-faq__item .mxn-ico { transition: none; }
+}
+
+/* ------------------------------------------- vestida: espaçamento de letra da SoftPay Display (o da casa)
+   A SoftPay Display é condensada: o −0,03 a −0,04em do Nex cola as letras. Todo título nela usa 0,005em e o h1 da
+   hero −0,0036em, como `.hero--video .hero__titulo` do sistema.css. No fim do arquivo para vencer as regras por largura. */
+.page-molde.mx-nextar-bebidas :is(
+  .mxn-titulo, .mxn-faq__titulo, .mxn-cartao__titulo, .mxn-depo__frase, .mxn-numero__valor, .mxn-numero__rotulo, .mxn-rel__titulo
+) { letter-spacing: 0.005em; }
+.page-molde.mx-nextar-bebidas .mxn-topo .mxn-h1 { letter-spacing: -0.0036em; }

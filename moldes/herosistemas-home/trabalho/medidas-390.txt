@@ -1,0 +1,521 @@
+== 1 hero y=97 h=1128 fundo=rgb(255, 255, 255) bgimg=none
+  div.e-con-full.e-flex x=20 y=16 350×47 bg=rgb(57, 99, 173) borda=1px rgb(255, 255, 255) raio=200px sombra=rgba(0, 0, 0, 0.05) 0px 2px 11.9px 0px pad=10px 16px
+  a x=37 y=27 117×25
+  img.attachment-large.size-large x=37 y=30 117×22 src=https://herosistemas.com.br/wp-content/uploads/2025/12/logo-hero.svg
+  svg x=331 y=32 22×15
+  div.elementor-image-box-title x=20 y=625 350×182 700 33.15px/36.465px Inter ls=normal cor=rgb(0, 0, 0) al=center "com pedidos, estoque e caixa integrados"
+  span.destaque x=90 y=623 211×113 700 33.15px/36.465px Inter ls=normal cor=rgb(57, 99, 173) al=center "Sistema para delivery de bebidas"
+  p.elementor-image-box-description x=20 y=819 350×96 400 16px/24px Inter ls=0.4px cor=rgb(118, 121, 136) al=center "Centralize sua operação no Sem perder vendas, sem perda de e"
+  li.elementor-icon-list-item x=20 y=920 350×23 pad=0px 0px 1.5px
+  svg x=20 y=920 21×21
+  span.elementor-icon-list-text x=46 y=921 292×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Integração com os principais canais de vendas"
+  li.elementor-icon-list-item x=20 y=944 350×23 pad=0px 0px 1.5px
+  svg x=20 y=944 21×21
+  span.elementor-icon-list-text x=46 y=945 220×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Controle de estoque em tempo real"
+  li.elementor-icon-list-item x=20 y=968 350×23 pad=0px 0px 1.5px
+  svg x=20 y=968 21×21
+  span.elementor-icon-list-text x=46 y=969 250×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Gestão de cascos, entregadores e caixa"
+  li.elementor-icon-list-item x=20 y=992 350×23 pad=0px 0px 1.5px
+  svg x=20 y=992 21×21
+  span.elementor-icon-list-text x=46 y=993 298×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Emissão fiscal integrada (NFC-e, NF-e e NFS-e)"
+  li.elementor-icon-list-item x=20 y=1016 350×21
+  svg x=20 y=1016 21×21
+  span.elementor-icon-list-text x=46 y=1017 149×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Cardápio digital próprio"
+  img.attachment-full.size-full x=37 y=1053 28×28 src=https://herosistemas.com.br/wp-content/uploads/2025/12/img-ex.svg
+  img.attachment-full.size-full x=57 y=1053 28×28 src=https://herosistemas.com.br/wp-content/uploads/2025/12/img-ex.svg
+  img.attachment-full.size-full x=76 y=1053 28×28 src=https://herosistemas.com.br/wp-content/uploads/2025/12/img-ex.svg
+  img.attachment-full.size-full x=96 y=1053 28×28 src=https://herosistemas.com.br/wp-content/uploads/2025/12/img-ex.svg
+  p.elementor-heading-title.elementor-size-default x=133 y=1053 161×27 600 11.2px/13.44px Inter ls=normal cor=rgb(0, 0, 0) al=start "Mais de 300 deliveries já usam a Hero no Brasil"
+  div.e-con-full.e-flex x=20 y=85 350×517 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.09) raio=24px pad=32px 20px
+  div.elementor-image-box-title x=41 y=118 308×53 700 24px/26.4px Inter ls=normal cor=rgb(0, 0, 0) al=center "Veja como a Hero pode"
+  span.destaque x=46 y=142 298×29 700 24px/26.4px Inter ls=normal cor=rgb(57, 99, 173) al=center "funcionar no seu delivery"
+  p.elementor-image-box-description x=41 y=178 308×42 400 14px/21px Inter ls=0.4px cor=rgb(118, 121, 136) al=center "Sem compromisso. Um consultor entra em contato para entender"
+  div.elementor-widget__width-inherit.elementor-widget-mobile__width-inherit x=41 y=240 308×274 bg=rgb(255, 255, 255) raio=24px
+  input.elementor-field.elementor-size-sm x=41 y=240 308×40 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.17) raio=4px pad=8px 16px
+  input.elementor-field.elementor-size-sm x=41 y=291 308×40 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.17) raio=4px pad=8px 16px
+  input.elementor-field.elementor-size-sm x=41 y=342 308×40 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.17) raio=4px pad=8px 16px
+  input.elementor-field.elementor-size-sm x=41 y=393 308×40 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.17) raio=4px pad=8px 16px
+  button.elementor-button.elementor-size-sm x=41 y=456 308×58 bg=rgb(249, 115, 22) raio=6px pad=20px 16px
+  span.elementor-button-text x=95 y=476 200×18 500 16px/17.6px Inter ls=normal cor=rgb(255, 255, 255) al=center "Agendar demonstração →"
+  p.elementor-heading-title.elementor-size-default x=41 y=523 308×46
+  a x=70 y=523 249×46 400 12.8px/15.36px Inter ls=normal cor=rgb(118, 121, 136) al=center "Usaremos seus dados para responder ao seu pedido e organizar"
+== 2 integracoes y=1225 h=199 fundo=rgb(243, 244, 246) bgimg=none
+  div.elementor-image-box-title x=29 y=17 332×75 700 20.8px/24.96px Inter ls=normal cor=rgb(57, 99, 173) al=center "Integrado com as principais plataformas de delivery de bebid"
+  img.swiper-slide-image x=-573 y=119 39×21 src=://herosistemas.com.br/wp-content/uploads/2026/08/ifood-blue-Copia.svg
+  img.swiper-slide-image x=-505 y=119 39×21 src=osistemas.com.br/wp-content/uploads/2026/08/ze-delivery-blue-Copia.svg
+  img.swiper-slide-image x=-434 y=110 34×38 src=s://herosistemas.com.br/wp-content/uploads/2026/08/99-blue-Copia-2.svg
+  img.swiper-slide-image x=-368 y=119 39×21 src=istemas.com.br/wp-content/uploads/2026/08/ze-delivery-blue-Copia-2.svg
+  img.swiper-slide-image x=-300 y=115 39×29 src=rosistemas.com.br/wp-content/uploads/2026/08/anota-AI-blue-Copia-2.svg
+  img.swiper-slide-image x=-231 y=119 39×21 src=/herosistemas.com.br/wp-content/uploads/2026/08/ifood-blue-Copia-2.svg
+  img.swiper-slide-image x=-161 y=110 34×38 src=https://herosistemas.com.br/wp-content/uploads/2026/08/99-blue.svg
+  img.swiper-slide-image x=-95 y=115 39×29 src=tps://herosistemas.com.br/wp-content/uploads/2026/08/anota-AI-blue.svg
+  img.swiper-slide-image x=-26 y=119 39×21 src=https://herosistemas.com.br/wp-content/uploads/2026/08/ifood-blue.svg
+  img.swiper-slide-image x=42 y=119 39×21 src=://herosistemas.com.br/wp-content/uploads/2026/08/ze-delivery-blue.svg
+  img.swiper-slide-image x=112 y=110 34×38 src=tps://herosistemas.com.br/wp-content/uploads/2026/08/99-blue-Copia.svg
+  img.swiper-slide-image x=179 y=115 39×29 src=herosistemas.com.br/wp-content/uploads/2026/08/anota-AI-blue-Copia.svg
+  img.swiper-slide-image x=247 y=119 39×21 src=://herosistemas.com.br/wp-content/uploads/2026/08/ifood-blue-Copia.svg
+  img.swiper-slide-image x=315 y=119 39×21 src=osistemas.com.br/wp-content/uploads/2026/08/ze-delivery-blue-Copia.svg
+  img.swiper-slide-image x=386 y=110 34×38 src=s://herosistemas.com.br/wp-content/uploads/2026/08/99-blue-Copia-2.svg
+  img.swiper-slide-image x=452 y=119 39×21 src=istemas.com.br/wp-content/uploads/2026/08/ze-delivery-blue-Copia-2.svg
+  img.swiper-slide-image x=520 y=115 39×29 src=rosistemas.com.br/wp-content/uploads/2026/08/anota-AI-blue-Copia-2.svg
+  img.swiper-slide-image x=589 y=119 39×21 src=/herosistemas.com.br/wp-content/uploads/2026/08/ifood-blue-Copia-2.svg
+  img.swiper-slide-image x=659 y=110 34×38 src=https://herosistemas.com.br/wp-content/uploads/2026/08/99-blue.svg
+  img.swiper-slide-image x=725 y=115 39×29 src=tps://herosistemas.com.br/wp-content/uploads/2026/08/anota-AI-blue.svg
+  img.swiper-slide-image x=794 y=119 39×21 src=https://herosistemas.com.br/wp-content/uploads/2026/08/ifood-blue.svg
+  img.swiper-slide-image x=862 y=119 39×21 src=://herosistemas.com.br/wp-content/uploads/2026/08/ze-delivery-blue.svg
+  img.swiper-slide-image x=932 y=110 34×38 src=tps://herosistemas.com.br/wp-content/uploads/2026/08/99-blue-Copia.svg
+  img.swiper-slide-image x=999 y=115 39×29 src=herosistemas.com.br/wp-content/uploads/2026/08/anota-AI-blue-Copia.svg
+== 3 video-diferenciais y=1424 h=774 fundo=rgb(57, 99, 173) bgimg=none
+  iframe.elementor-video x=20 y=-24 350×197 bg=rgb(0, 0, 0) iframe=https://www.youtube-nocookie.com/embed/bbOPnDB1wKc?controls=
+  p.elementor-heading-title.elementor-size-default x=20 y=217 350×69 600 28.8px/34.56px Inter ls=normal cor=rgb(255, 255, 255) al=center "Diferenciais da Hero Sistemas"
+  svg x=20 y=322 32×32
+  span x=64 y=319 213×37 400 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "Pedidos do direto no sistema"
+  span.sb x=64 y=319 167×37 600 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "Zé Delivery e iFood Bebidas"
+  svg x=20 y=390 32×32
+  span x=64 y=388 228×37 400 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "e preços sempre atualizados em tempo real"
+  span.sb x=64 y=388 165×17 600 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "Estoque 100% integrado"
+  svg x=20 y=458 32×32
+  span x=64 y=456 189×37 400 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "nada de ficar digitando manualmente"
+  span.sb x=64 y=456 109×17 600 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "Zero retrabalho:"
+  svg x=20 y=523 32×32
+  span x=64 y=530 279×17 400 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "nas entregas"
+  span.sb x=64 y=530 190×17 600 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "Menos erros, mais agilidade"
+  svg x=20 y=587 32×32
+  span x=64 y=585 193×37 400 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "mesmo em alto volume de pedidos"
+  span.sb x=64 y=585 140×17 600 14px/19.6px Inter ls=normal cor=rgb(255, 255, 255) al=start "Performance estável"
+  li.elementor-icon-list-item.elementor-inline-item x=-203 y=652 556×200
+  span.elementor-icon-list-text x=-203 y=652 556×200 600 200px/200px "Space Ranger" ls=-5.503px cor=rgba(255, 255, 255, 0.05) al=center "HERO"
+  li.elementor-icon-list-item.elementor-inline-item x=359 y=652 556×200
+  span.elementor-icon-list-text x=359 y=652 556×200 600 200px/200px "Space Ranger" ls=-5.503px cor=rgba(255, 255, 255, 0.05) al=center "HERO"
+  li.elementor-icon-list-item.elementor-inline-item x=921 y=652 556×200
+  span.elementor-icon-list-text x=921 y=652 556×200 600 200px/200px "Space Ranger" ls=-5.503px cor=rgba(255, 255, 255, 0.05) al=center "HERO"
+  li.elementor-icon-list-item.elementor-inline-item x=1483 y=652 556×200
+  span.elementor-icon-list-text x=1483 y=652 556×200 600 200px/200px "Space Ranger" ls=-5.503px cor=rgba(255, 255, 255, 0.05) al=center "HERO"
+  a.elementor-button.elementor-button-link x=25 y=668 339×58 bg=rgb(57, 99, 173) bgi=linear-gradient(99deg, rgb(57, 99, 173) -32.87%, rgb(93, 197, 235) 123.96%) borda=1px rgb(100, 156, 255) raio=100px pad=10px 22px
+  span.elementor-button-icon x=306 y=679 36×36 bg=rgb(208, 239, 255) raio=18.069px
+  svg x=316 y=691 16×13
+  span.elementor-button-text x=48 y=679 234×36 500 14px/18.2px Inter ls=-0.16px cor=rgb(255, 255, 255) al=center "Quero ver como funciona na prática"
+== 4 situacoes-solucoes y=2198 h=3386 fundo=rgb(255, 255, 255) bgimg=none
+  svg x=132 y=0 127×32
+  div.elementor-image-box-title x=20 y=64 350×95 700 28.8px/31.68px Inter ls=normal cor=rgb(23, 24, 28) al=center "Você já passou por"
+  span.destaque x=65 y=94 260×67 700 28.8px/31.68px Inter ls=normal cor=rgb(57, 99, 173) al=center "alguma dessas situações?"
+  a.elementor-button.elementor-button-link x=83 y=181 224×58 bg=rgb(57, 99, 173) borda=1px rgb(100, 156, 255) raio=100px pad=10px 22px
+  span.elementor-button-icon x=248 y=192 36×36 bg=rgb(208, 239, 255) raio=18.069px
+  svg x=258 y=204 16×13
+  span.elementor-button-text x=106 y=192 119×36 500 14px/18.2px Inter ls=-0.16px cor=rgb(255, 255, 255) al=center "Quero saber mais!"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=264 350×210 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=297 30×27 src=ttps://herosistemas.com.br/wp-content/uploads/2026/08/atencao-icon.svg
+  h3.elementor-image-box-title x=41 y=342 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Pedido chegou no Zé Delivery e você ficou sabendo só depois"
+  p.elementor-image-box-description x=41 y=399 308×42 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "O estoque já não batia e a conferência virou rotina manual t"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=484 350×231 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=517 30×27 src=ttps://herosistemas.com.br/wp-content/uploads/2026/08/atencao-icon.svg
+  h3.elementor-image-box-title x=41 y=561 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Perdeu casco e não sabe por quê"
+  p.elementor-image-box-description x=41 y=618 308×63 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "O controle em papel ou planilha falha toda semana. Cliente d"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=724 350×234 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=757 30×27 src=ttps://herosistemas.com.br/wp-content/uploads/2026/08/atencao-icon.svg
+  h3.elementor-image-box-title x=41 y=802 308×75 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Entregador saiu, voltou, e você não tem certeza do que entre"
+  p.elementor-image-box-description x=41 y=884 308×42 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "Sem controle de rota e devolução, cada entrega é uma aposta."
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=969 350×231 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=1002 30×27 src=ttps://herosistemas.com.br/wp-content/uploads/2026/08/atencao-icon.svg
+  h3.elementor-image-box-title x=41 y=1046 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Fechou o dia sem saber se teve lucro ou prejuízo"
+  p.elementor-image-box-description x=41 y=1103 308×63 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "As vendas aconteceram, mas o caixa não fecha. Você não conse"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=1209 350×231 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=1242 30×27 src=ttps://herosistemas.com.br/wp-content/uploads/2026/08/atencao-icon.svg
+  h3.elementor-image-box-title x=41 y=1287 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Pedidos chegando por vários canais ao mesmo tempo"
+  p.elementor-image-box-description x=41 y=1344 308×63 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "Zé Delivery, iFood, WhatsApp — você perdeu pedido no meio da"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=1450 350×231 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=1483 30×27 src=ttps://herosistemas.com.br/wp-content/uploads/2026/08/atencao-icon.svg
+  h3.elementor-image-box-title x=41 y=1527 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Emitir nota fiscal ainda é um processo separado"
+  p.elementor-image-box-description x=41 y=1584 308×63 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "Sai do sistema de pedidos, abre outro programa, digita tudo "
+  div.elementor-widget-icon-box x=135 y=1735 120×31 bg=rgba(255, 255, 255, 0.01) borda=1px rgb(57, 99, 173) raio=100px pad=12px 24px
+  span x=160 y=1743 70×15 600 12.8px/5.12px Inter ls=normal cor=rgb(57, 99, 173) al=center "SOlUÇÕES"
+  p.elementor-heading-title.elementor-size-default x=20 y=1778 350×63 600 28.8px/31.68px Inter ls=normal cor=rgb(23, 24, 28) al=center "O que a Hero"
+  span.destaque x=80 y=1776 260×67 600 28.8px/31.68px Inter ls=normal cor=rgb(57, 99, 173) al=center "resolve na sua operação"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=1854 350×251 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=1887 30×27 src=https://herosistemas.com.br/wp-content/uploads/2026/08/check-blue-.svg
+  h3.elementor-image-box-title x=41 y=1931 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Integração em tempo real com todos os canais"
+  p.elementor-image-box-description x=41 y=1988 308×84 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "Zé Delivery, iFood Bebidas, 99Food e AnotaAI em um só painel"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=2117 350×230 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=2150 30×27 src=https://herosistemas.com.br/wp-content/uploads/2026/08/check-blue-.svg
+  h3.elementor-image-box-title x=41 y=2195 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Controle de cascos atualizado a cada entrega"
+  p.elementor-image-box-description x=41 y=2252 308×63 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "Saída e devolução de casco registradas por cliente. Você sab"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=2360 350×251 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=2393 30×27 src=https://herosistemas.com.br/wp-content/uploads/2026/08/check-blue-.svg
+  h3.elementor-image-box-title x=41 y=2437 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Gestão completa de entregadores"
+  p.elementor-image-box-description x=41 y=2494 308×84 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "Rota atribuída, entregas realizadas e devoluções registradas"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=2623 350×230 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=2656 30×27 src=https://herosistemas.com.br/wp-content/uploads/2026/08/check-blue-.svg
+  h3.elementor-image-box-title x=41 y=2701 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Caixa do dia integrado à operação"
+  p.elementor-image-box-description x=41 y=2757 308×63 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "Todas as entradas e saídas consolidadas automaticamente. Rel"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=2865 350×230 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=2898 30×27 src=https://herosistemas.com.br/wp-content/uploads/2026/08/check-blue-.svg
+  h3.elementor-image-box-title x=41 y=2943 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Um único painel para todos os pedidos"
+  p.elementor-image-box-description x=41 y=3000 308×63 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "Chega pelo Zé Delivery, iFood ou AnotaAI — aparece no mesmo "
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=3108 350×230 bg=rgba(255, 255, 255, 0.063) borda=1px rgba(23, 24, 28, 0.25) raio=14px pad=32px 20px
+  img.attachment-full.size-full x=41 y=3141 30×27 src=https://herosistemas.com.br/wp-content/uploads/2026/08/check-blue-.svg
+  h3.elementor-image-box-title x=41 y=3185 308×50 700 19.2px/24.96px Inter ls=normal cor=rgb(23, 24, 28) al=start "Emissão fiscal dentro do próprio sistema"
+  p.elementor-image-box-description x=41 y=3242 308×63 400 14px/21px Inter ls=normal cor=rgb(122, 122, 122) al=start "NFC-e, NF-e e NFS-e emitidos diretamente pelo sistema Hero, "
+== 5 depoimentos y=5584 h=2920 fundo=rgb(237, 238, 238) bgimg=none
+  div.elementor-widget-icon-box x=123 y=48 144×31 bg=rgba(255, 255, 255, 0.01) borda=1px rgb(57, 99, 173) raio=100px pad=12px 24px
+  span x=148 y=56 94×15 600 12.8px/5.12px Inter ls=normal cor=rgb(57, 99, 173) al=center "DEPOIMENTOS"
+  p.elementor-heading-title.elementor-size-default x=20 y=96 350×63 600 28.8px/31.68px Inter ls=normal cor=rgb(23, 24, 28) al=center "O que os"
+  span.destaque x=95 y=94 220×67 600 28.8px/31.68px Inter ls=normal cor=rgb(57, 99, 173) al=center "clientes da Hero dizem"
+  div.e-con-full.e-flex x=38 y=219 315×483 bg=rgb(255, 255, 255) borda=1px rgba(255, 255, 255, 0.09) raio=14px pad=0px 20px 32px
+  img.attachment-full.size-full x=164 y=190 62×62 raio=9px src=https://herosistemas.com.br/wp-content/uploads/2026/08/Luan.webp
+  h3.elementor-image-box-title x=150 y=270 90×29 700 24px/28.8px Inter ls=normal cor=rgb(57, 99, 173) al=center "Mizael"
+  p.elementor-image-box-description x=150 y=298 90×19 400 12.8px/19.2px Inter ls=normal cor=rgb(122, 122, 122) al=center "São Paulo - SP"
+  img.attachment-large.size-large x=59 y=335 273×324 raio=10px src=https://herosistemas.com.br/wp-content/uploads/2026/02/img-dep-10.avif
+  div.e-con-full.e-flex x=38 y=745 315×419 bg=rgb(255, 255, 255) borda=1px rgba(255, 255, 255, 0.09) raio=14px pad=0px 20px 32px
+  img.attachment-full.size-full x=164 y=716 62×62 raio=9px src=https://herosistemas.com.br/wp-content/uploads/2026/08/Kaique.webp
+  h3.elementor-image-box-title x=138 y=796 115×29 700 24px/28.8px Inter ls=normal cor=rgb(57, 99, 173) al=center "Francisco"
+  p.elementor-image-box-description x=138 y=825 115×19 400 12.8px/19.2px Inter ls=normal cor=rgb(122, 122, 122) al=center "Fortaleza - CE"
+  img.attachment-large.size-large x=59 y=862 273×260 raio=10px src=https://herosistemas.com.br/wp-content/uploads/2026/02/img-dep-04.avif
+  div.e-con-full.e-flex x=38 y=1208 315×382 bg=rgb(255, 255, 255) borda=1px rgba(255, 255, 255, 0.09) raio=14px pad=0px 20px 32px
+  img.attachment-full.size-full x=164 y=1179 62×62 raio=9px src=https://herosistemas.com.br/wp-content/uploads/2026/08/Leo.webp
+  h3.elementor-image-box-title x=141 y=1259 108×29 700 24px/28.8px Inter ls=normal cor=rgb(57, 99, 173) al=center "Leo"
+  p.elementor-image-box-description x=141 y=1288 108×19 400 12.8px/19.2px Inter ls=normal cor=rgb(122, 122, 122) al=center "Florianópolis - SC"
+  img.attachment-large.size-large x=59 y=1325 273×224 raio=10px src=https://herosistemas.com.br/wp-content/uploads/2026/02/img-dep-05.avif
+  div.e-con-full.e-flex x=38 y=1635 315×404 bg=rgb(255, 255, 255) borda=1px rgba(255, 255, 255, 0.09) raio=14px pad=0px 20px 32px
+  img.attachment-full.size-full x=164 y=1605 62×62 raio=9px src=https://herosistemas.com.br/wp-content/uploads/2026/08/Felipe.webp
+  h3.elementor-image-box-title x=158 y=1685 74×29 700 24px/28.8px Inter ls=normal cor=rgb(57, 99, 173) al=center "Felipe"
+  p.elementor-image-box-description x=158 y=1714 74×19 400 12.8px/19.2px Inter ls=normal cor=rgb(122, 122, 122) al=center "Brasília - DF"
+  img.attachment-large.size-large x=59 y=1751 273×246 raio=10px src=https://herosistemas.com.br/wp-content/uploads/2026/02/img-dep-02.avif
+  div.e-con-full.e-flex x=38 y=2083 315×409 bg=rgb(255, 255, 255) borda=1px rgba(255, 255, 255, 0.09) raio=14px pad=0px 20px 32px
+  img.attachment-full.size-full x=164 y=2054 62×62 raio=9px src=https://herosistemas.com.br/wp-content/uploads/2026/08/Bianca.webp
+  h3.elementor-image-box-title x=155 y=2134 80×29 700 24px/28.8px Inter ls=normal cor=rgb(57, 99, 173) al=center "Bianca"
+  p.elementor-image-box-description x=155 y=2162 80×19 400 12.8px/19.2px Inter ls=normal cor=rgb(122, 122, 122) al=center "Palmas - TO"
+  img.attachment-large.size-large x=59 y=2200 273×250 raio=10px src=https://herosistemas.com.br/wp-content/uploads/2026/02/img-dep-01.avif
+  div.e-con-full.e-flex x=38 y=2536 315×337 bg=rgb(255, 255, 255) borda=1px rgba(255, 255, 255, 0.09) raio=14px pad=0px 20px 32px
+  img.attachment-full.size-full x=164 y=2506 62×62 raio=9px src=https://herosistemas.com.br/wp-content/uploads/2026/08/Renan.webp
+  h3.elementor-image-box-title x=156 y=2586 78×29 700 24px/28.8px Inter ls=normal cor=rgb(57, 99, 173) al=center "Renan"
+  p.elementor-image-box-description x=156 y=2615 78×19 400 12.8px/19.2px Inter ls=normal cor=rgb(122, 122, 122) al=center "Goiânia - GO"
+  img.attachment-large.size-large x=59 y=2652 273×178 raio=10px src=https://herosistemas.com.br/wp-content/uploads/2026/02/img-dep-08.avif
+== 6 app y=8505 h=1446 fundo=rgb(255, 255, 255) bgimg=none
+  div.hero-admin-showcase__glow.hero-admin-showcase__glow--one x=-180 y=-180 420×420 bgi=radial-gradient(circle, rgba(96, 116, 230, 0.48), rgba(0, 0, 0, 0) 69%) raio=50%
+  div.hero-admin-showcase__glow.hero-admin-showcase__glow--two x=70 y=1196 540×540 bgi=radial-gradient(circle, rgba(154, 86, 255, 0.55), rgba(0, 0, 0, 0) 70%) raio=50%
+  span.hero-admin-showcase__eyebrow x=110 y=74 171×40 800 13px/19.5px -apple-system ls=1.69px cor=rgb(216, 221, 255) al=center bg=rgba(255, 255, 255, 0.1) borda=1px rgba(255, 255, 255, 0.25) raio=999px pad=9px 14px "APP HERO ADMIN"
+  h2 x=18 y=133 354×158 800 38px/39.52px -apple-system ls=-1.71px cor=rgb(255, 255, 255) al=center "Conte o estoque pelo celular."
+  span x=55 y=209 279×85 800 38px/39.52px -apple-system ls=-1.71px cor=rgb(174, 190, 255) al=center "Sincronize com a Hero."
+  p.hero-admin-showcase__lead x=18 y=316 354×84 400 17px/28.05px -apple-system ls=normal cor=rgba(255, 255, 255, 0.82) al=center "Transforme o próprio telefone em um leitor de código de barr"
+  span x=63 y=431 263×43 650 14px/21px -apple-system ls=normal cor=rgb(255, 255, 255) al=center bg=rgba(255, 255, 255, 0.09) borda=1px rgba(255, 255, 255, 0.14) raio=12px pad=10px 13px "Leitura pela câmera"
+  span x=63 y=484 263×43 650 14px/21px -apple-system ls=normal cor=rgb(255, 255, 255) al=center bg=rgba(255, 255, 255, 0.09) borda=1px rgba(255, 255, 255, 0.14) raio=12px pad=10px 13px "Contagem em tempo real"
+  span x=63 y=537 263×43 650 14px/21px -apple-system ls=normal cor=rgb(255, 255, 255) al=center bg=rgba(255, 255, 255, 0.09) borda=1px rgba(255, 255, 255, 0.14) raio=12px pad=10px 13px "Sincronização com o ERP Hero"
+  a.hero-admin-store.hero-admin-store--apple x=103 y=614 184×55 raio=9px
+  img.hero-admin-store__badge x=86 y=614 207×55 src=v2/badges/download-on-the-app-store/black/pt-br?releaseDate=1782259200
+  a.hero-admin-store.hero-admin-store--google x=103 y=682 184×55 raio=9px
+  img.hero-admin-store__badge x=108 y=673 165×73 src=com/intl/en_us/badges/static/images/badges/pt-br_badge_web_generic.png
+  p.hero-admin-showcase__note x=18 y=753 354×20 400 13px/19.5px -apple-system ls=normal cor=rgba(255, 255, 255, 0.6) al=center "Disponível para clientes Hero Sistemas."
+  div.hero-admin-phone-shadow x=10 y=912 370×370 bgi=radial-gradient(circle, rgba(125, 144, 255, 0.52), rgba(82, 59, 213, 0.16) 55%, rgba(0, 0, raio=50%
+  div.hero-admin-phone x=60 y=822 270×550 bgi=linear-gradient(155deg, rgb(69, 75, 93), rgb(9, 11, 18) 42%, rgb(34, 39, 53)) borda=1px rgba(255, 255, 255, 0.4) raio=44px sombra=rgba(3, 5, 23, 0.48) 0px 38px 70px 0px, rgba(255, 255, 255, 0.08) 0px  pad=11px
+  div.hero-admin-phone__speaker x=147 y=840 96×25 bg=rgb(12, 14, 21) raio=0px 0px 16px 16px
+  div.hero-admin-phone__screen x=72 y=834 246×526 bg=rgb(245, 247, 251) raio=35px
+  div.hero-admin-phone__topbar x=72 y=834 246×42 bg=rgb(32, 46, 113) pad=12px 20px 0px
+  span x=92 y=846 23×30 800 10px/15px -apple-system ls=normal cor=rgb(255, 255, 255) al=center "9:41"
+  span x=264 y=846 34×30 800 10px/15px -apple-system ls=normal cor=rgb(255, 255, 255) al=center "● ● ●"
+  div.hero-admin-phone__brand x=72 y=876 246×70 bgi=linear-gradient(135deg, rgb(32, 46, 113), rgb(92, 75, 221)) pad=15px 20px
+  img x=95 y=898 142×27 src=https://herosistemas.com.br/wp-content/uploads/2025/12/logo-hero.svg
+  span x=247 y=901 49×20 800 8px/12px -apple-system ls=1.12px cor=rgb(255, 255, 255) al=center bg=rgba(255, 255, 255, 0.14) raio=5px pad=4px 7px "ADMIN"
+  span.hero-admin-phone__step x=112 y=975 166×11 800 9px/13.5px -apple-system ls=1.08px cor=rgb(81, 102, 176) al=center "INVENTÁRIO EM ANDAMENTO"
+  h3 x=89 y=998 212×53 800 23px/26.45px -apple-system ls=-0.46px cor=rgb(18, 21, 46) al=center "Contagem de estoque"
+  p x=89 y=1055 212×35 400 12px/17.4px -apple-system ls=normal cor=rgb(112, 117, 138) al=center "Aponte a câmera para o código de barras."
+  div.hero-admin-scanner x=89 y=1106 212×155 bgi=linear-gradient(145deg, rgb(255, 255, 255), rgb(238, 241, 248)) borda=1px rgb(223, 227, 239) raio=22px sombra=rgba(54, 68, 132, 0.07) 0px 0px 30px 0px inset
+  div.hero-admin-scanner__corners x=112 y=1129 166×109 bgi=linear-gradient(rgb(83, 107, 209), rgb(83, 107, 209)), linear-gradient(rgb(83, 107, 209),  borda=2px rgba(0, 0, 0, 0)
+  div.hero-admin-barcode x=127 y=1152 136×62 bgi=repeating-linear-gradient(90deg, rgb(17, 17, 17) 0px, rgb(17, 17, 17) 3px, rgba(0, 0, 0, 0
+  div.hero-admin-product x=89 y=1273 212×55 bg=rgb(241, 251, 243) borda=1px rgb(220, 233, 223) raio=14px pad=9px
+  span.hero-admin-product__check x=99 y=1285 30×30 800 16px/24px -apple-system ls=normal cor=rgb(255, 255, 255) al=center bg=rgb(85, 185, 95) raio=10px "✓"
+  span x=89 y=1336 102×63 bg=rgb(255, 255, 255) borda=1px rgb(229, 232, 241) raio=12px pad=11px
+  span x=200 y=1336 102×63 bg=rgb(255, 255, 255) borda=1px rgb(229, 232, 241) raio=12px pad=11px
+== 7 planos y=9935 h=2830 fundo=rgb(255, 255, 255) bgimg=none
+  div.scroll-bottom.elementor-widget-icon-box x=144 y=48 103×31 bg=rgba(255, 255, 255, 0.01) borda=1px rgb(57, 99, 173) raio=100px pad=12px 24px
+  span x=169 y=56 53×15 600 12.8px/5.12px Inter ls=normal cor=rgb(57, 99, 173) al=center "PLANOS"
+  p.elementor-heading-title.elementor-size-default x=20 y=95 350×63 600 28.8px/31.68px Inter ls=normal cor=rgb(23, 24, 28) al=center "Escolha o plano para o"
+  span.destaque x=157 y=125 170×35 600 28.8px/31.68px Inter ls=normal cor=rgb(57, 99, 173) al=center "seu negócio"
+  div.e-con-full.e-flex x=20 y=191 350×840 bg=rgb(250, 251, 251) borda=1px rgba(57, 99, 173, 0.1) raio=12px sombra=rgba(0, 0, 0, 0.05) 0px 2px 11.9px 0px pad=32px 24px
+  p.elementor-heading-title.elementor-size-default x=45 y=224 279×35 500 32px/35.2px Inter ls=normal cor=rgb(23, 24, 28) al=start "Essencial (balcão)"
+  div.elementor-image-box-title x=45 y=271 300×49 700 40px/40px Inter ls=normal cor=rgb(57, 99, 173) al=start "R$187,90"
+  span.font1 x=225 y=291 34×17 700 14px/40px Inter ls=normal cor=rgb(57, 99, 173) al=start "/mês"
+  p.elementor-image-box-description x=45 y=323 300×14 500 14px/14px Inter ls=normal cor=rgb(57, 99, 173) al=start "15% de desconto no plano anual à vista"
+  li.elementor-icon-list-item x=45 y=362 297×26 pad=0px 0px 1.5px
+  svg x=45 y=362 24×24
+  span.elementor-icon-list-text x=75 y=364 190×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Gestão de Produtos e Estoque"
+  li.elementor-icon-list-item x=45 y=389 297×26 pad=0px 0px 1.5px
+  svg x=45 y=389 24×24
+  span.elementor-icon-list-text x=75 y=391 120×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Gestão de Clientes"
+  li.elementor-icon-list-item x=45 y=416 297×26 pad=0px 0px 1.5px
+  svg x=45 y=416 24×24
+  span.elementor-icon-list-text x=75 y=418 155×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Sistema de Pedidos PDV"
+  li.elementor-icon-list-item x=45 y=443 297×26 pad=0px 0px 1.5px
+  svg x=45 y=443 24×24
+  span.elementor-icon-list-text x=75 y=445 134×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Relatórios de Vendas"
+  li.elementor-icon-list-item x=45 y=470 297×26 pad=0px 0px 1.5px
+  svg x=45 y=470 24×24
+  span.elementor-icon-list-text x=75 y=472 122×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Pedido consignado"
+  li.elementor-icon-list-item x=45 y=497 297×26 pad=0px 0px 1.5px
+  svg x=45 y=497 24×24
+  span.elementor-icon-list-text x=75 y=499 112×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Pedido agendado"
+  li.elementor-icon-list-item x=45 y=524 297×26 pad=0px 0px 1.5px
+  svg x=45 y=524 24×24
+  span.elementor-icon-list-text x=75 y=526 132×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Sugestão de compra"
+  li.elementor-icon-list-item x=45 y=551 297×26 pad=0px 0px 1.5px
+  svg x=45 y=551 24×24
+  span.elementor-icon-list-text x=75 y=553 79×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Varejo/dose"
+  li.elementor-icon-list-item x=45 y=578 297×26 pad=0px 0px 1.5px
+  svg x=45 y=578 24×24
+  span.elementor-icon-list-text x=75 y=580 156×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Notificações de validade"
+  li.elementor-icon-list-item x=45 y=605 297×26 pad=0px 0px 1.5px
+  svg x=45 y=605 24×24
+  span.elementor-icon-list-text x=75 y=607 166×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Alerta de conta recorrente"
+  li.elementor-icon-list-item x=45 y=632 297×26 pad=0px 0px 1.5px
+  svg x=45 y=632 24×24
+  span.cinza x=80 y=636 138×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Integração Zé Delivery"
+  li.elementor-icon-list-item x=45 y=659 297×26 pad=0px 0px 1.5px
+  svg x=45 y=659 24×24
+  span.cinza x=80 y=663 262×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Desativar Produtos na Hero Desativa no Zé"
+  li.elementor-icon-list-item x=45 y=686 297×26 pad=0px 0px 1.5px
+  svg x=45 y=686 24×24
+  span.cinza x=80 y=690 118×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Controle de cascos"
+  li.elementor-icon-list-item x=45 y=713 297×26 pad=0px 0px 1.5px
+  svg x=45 y=713 24×24
+  span.cinza x=80 y=717 185×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Desempenho de entregadores"
+  li.elementor-icon-list-item x=45 y=740 297×26 pad=0px 0px 1.5px
+  svg x=45 y=740 24×24
+  span.cinza x=80 y=744 185×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Integração com iFood Bebidas"
+  li.elementor-icon-list-item x=45 y=767 297×26 pad=0px 0px 1.5px
+  svg x=45 y=767 24×24
+  span.cinza x=80 y=771 111×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Auditoria de iFood"
+  li.elementor-icon-list-item x=45 y=794 297×26 pad=0px 0px 1.5px
+  svg x=45 y=794 24×24
+  span.cinza x=80 y=798 93×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Contas a Pagar"
+  li.elementor-icon-list-item x=45 y=821 297×26 pad=0px 0px 1.5px
+  svg x=45 y=821 24×24
+  span.cinza x=80 y=825 108×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Contas a Receber"
+  li.elementor-icon-list-item x=45 y=848 297×26 pad=0px 0px 1.5px
+  svg x=45 y=848 24×24
+  span.cinza x=80 y=852 226×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Módulo fiscal (NFC-e, NF-e e NFS-e)"
+  li.elementor-icon-list-item x=45 y=875 297×26 pad=0px 0px 1.5px
+  svg x=45 y=875 24×24
+  span.cinza x=80 y=879 130×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Cardápio Digital Hero"
+  li.elementor-icon-list-item x=45 y=902 297×24
+  svg x=45 y=902 24×24
+  span.cinza x=80 y=906 189×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Nuvem de Documentos Fiscais"
+  a.elementor-button.elementor-button-link x=108 y=950 174×48 bg=rgba(57, 99, 173, 0) borda=1px rgb(57, 99, 173) raio=100px pad=14px 28px
+  span.elementor-button-text x=137 y=965 116×18 500 14px/18.2px Inter ls=-0.16px cor=rgb(57, 99, 173) al=center "Quero este plano!"
+  div.e-con-full.e-flex x=20 y=1047 350×840 bg=rgb(250, 251, 251) borda=1px rgba(57, 99, 173, 0.1) raio=12px sombra=rgba(0, 0, 0, 0.05) 0px 2px 11.9px 0px pad=32px 24px
+  p.elementor-heading-title.elementor-size-default x=45 y=1080 179×35 500 32px/35.2px Inter ls=normal cor=rgb(23, 24, 28) al=start "Profissional"
+  div.elementor-image-box-title x=45 y=1127 300×49 700 40px/40px Inter ls=normal cor=rgb(57, 99, 173) al=start "R$287,90"
+  span.font1 x=233 y=1147 34×17 700 14px/40px Inter ls=normal cor=rgb(57, 99, 173) al=start "/mês"
+  p.elementor-image-box-description x=45 y=1179 300×14 500 14px/14px Inter ls=normal cor=rgb(57, 99, 173) al=start "15% de desconto no plano anual à vista"
+  li.elementor-icon-list-item x=45 y=1218 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1218 24×24
+  span.elementor-icon-list-text x=75 y=1221 190×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Gestão de Produtos e Estoque"
+  li.elementor-icon-list-item x=45 y=1245 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1245 24×24
+  span.elementor-icon-list-text x=75 y=1248 120×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Gestão de Clientes"
+  li.elementor-icon-list-item x=45 y=1272 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1272 24×24
+  span.elementor-icon-list-text x=75 y=1275 155×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Sistema de Pedidos PDV"
+  li.elementor-icon-list-item x=45 y=1299 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1299 24×24
+  span.elementor-icon-list-text x=75 y=1302 134×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Relatórios de Vendas"
+  li.elementor-icon-list-item x=45 y=1326 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1326 24×24
+  span.elementor-icon-list-text x=75 y=1329 122×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Pedido consignado"
+  li.elementor-icon-list-item x=45 y=1353 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1353 24×24
+  span.elementor-icon-list-text x=75 y=1356 112×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Pedido agendado"
+  li.elementor-icon-list-item x=45 y=1380 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1380 24×24
+  span.elementor-icon-list-text x=75 y=1383 132×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Sugestão de compra"
+  li.elementor-icon-list-item x=45 y=1407 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1407 24×24
+  span.elementor-icon-list-text x=75 y=1410 79×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Varejo/dose"
+  li.elementor-icon-list-item x=45 y=1434 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1434 24×24
+  span.elementor-icon-list-text x=75 y=1437 156×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Notificações de validade"
+  li.elementor-icon-list-item x=45 y=1461 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1461 24×24
+  span.elementor-icon-list-text x=75 y=1464 166×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Alerta de conta recorrente"
+  li.elementor-icon-list-item x=45 y=1488 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1488 24×24
+  span.elementor-icon-list-text x=75 y=1491 143×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Integração Zé Delivery"
+  li.elementor-icon-list-item x=45 y=1515 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1515 24×24
+  span.elementor-icon-list-text x=75 y=1518 267×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Desativar Produtos na Hero Desativa no Zé"
+  li.elementor-icon-list-item x=45 y=1542 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1542 24×24
+  span.elementor-icon-list-text x=75 y=1545 123×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Controle de cascos"
+  li.elementor-icon-list-item x=45 y=1569 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1569 24×24
+  span.elementor-icon-list-text x=75 y=1572 190×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Desempenho de entregadores"
+  li.elementor-icon-list-item x=45 y=1596 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1596 24×24
+  span.cinza x=80 y=1601 183×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Integração com Ifood Bebidas"
+  li.elementor-icon-list-item x=45 y=1623 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1623 24×24
+  span.cinza x=80 y=1628 109×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Auditoria de Ifood"
+  li.elementor-icon-list-item x=45 y=1650 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1650 24×24
+  span.cinza x=80 y=1655 93×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Contas a pagar"
+  li.elementor-icon-list-item x=45 y=1677 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1677 24×24
+  span.cinza x=80 y=1682 105×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Contas a receber"
+  li.elementor-icon-list-item x=45 y=1704 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1704 24×24
+  span.cinza x=80 y=1709 226×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Módulo fiscal (NFC-e, NF-e e NFS-e)"
+  li.elementor-icon-list-item x=45 y=1731 297×26 pad=0px 0px 1.5px
+  svg x=45 y=1731 24×24
+  span.cinza x=80 y=1736 130×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Cardápio Digital Hero"
+  li.elementor-icon-list-item x=45 y=1758 297×24
+  svg x=45 y=1758 24×24
+  span.cinza x=80 y=1763 189×15 500 12.8px/19.2px Inter ls=normal cor=rgb(118, 121, 136) al=start "Nuvem de Documentos Fiscais"
+  a.elementor-button.elementor-button-link x=108 y=1806 174×48 bg=rgba(57, 99, 173, 0) borda=1px rgb(57, 99, 173) raio=100px pad=14px 28px
+  span.elementor-button-text x=137 y=1821 116×18 500 14px/18.2px Inter ls=-0.16px cor=rgb(57, 99, 173) al=center "Quero este plano!"
+  div.elementor-widget__width-initial.elementor-widget-mobile__width-inherit x=20 y=1907 350×42 bg=rgb(57, 99, 173) raio=12px 12px 0px 0px pad=8px 0px 18px
+  p.elementor-heading-title.elementor-size-default x=20 y=1915 350×16 600 14px/15.4px Inter ls=normal cor=rgb(255, 255, 255) al=center "Mais popular"
+  img x=141 y=1915 14×14 src=https://herosistemas.com.br//wp-content/uploads/2025/12/fire.png
+  div.e-con-full.e-flex x=20 y=1942 350×840 bg=rgb(250, 251, 251) borda=1px rgba(57, 99, 173, 0.1) raio=12px sombra=rgba(0, 0, 0, 0.05) 0px 2px 11.9px 0px pad=32px 24px
+  p.elementor-heading-title.elementor-size-default x=45 y=1975 135×35 500 32px/35.2px Inter ls=normal cor=rgb(23, 24, 28) al=start "Premium"
+  div.elementor-image-box-title x=45 y=2022 300×49 700 40px/40px Inter ls=normal cor=rgb(57, 99, 173) al=start "R$367,90"
+  span.font1 x=233 y=2042 34×17 700 14px/40px Inter ls=normal cor=rgb(57, 99, 173) al=start "/mês"
+  p.elementor-image-box-description x=45 y=2074 300×14 500 14px/14px Inter ls=normal cor=rgb(57, 99, 173) al=start "15% de desconto no plano anual à vista"
+  li.elementor-icon-list-item x=45 y=2113 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2113 24×24
+  span.elementor-icon-list-text x=75 y=2115 190×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Gestão de Produtos e Estoque"
+  li.elementor-icon-list-item x=45 y=2140 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2140 24×24
+  span.elementor-icon-list-text x=75 y=2142 120×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Gestão de Clientes"
+  li.elementor-icon-list-item x=45 y=2167 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2167 24×24
+  span.elementor-icon-list-text x=75 y=2169 155×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Sistema de Pedidos PDV"
+  li.elementor-icon-list-item x=45 y=2194 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2194 24×24
+  span.elementor-icon-list-text x=75 y=2196 134×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Relatórios de Vendas"
+  li.elementor-icon-list-item x=45 y=2221 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2221 24×24
+  span.elementor-icon-list-text x=75 y=2223 122×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Pedido consignado"
+  li.elementor-icon-list-item x=45 y=2248 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2248 24×24
+  span.elementor-icon-list-text x=75 y=2250 112×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Pedido agendado"
+  li.elementor-icon-list-item x=45 y=2275 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2275 24×24
+  span.elementor-icon-list-text x=75 y=2277 132×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Sugestão de compra"
+  li.elementor-icon-list-item x=45 y=2302 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2302 24×24
+  span.elementor-icon-list-text x=75 y=2304 79×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Varejo/dose"
+  li.elementor-icon-list-item x=45 y=2329 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2329 24×24
+  span.elementor-icon-list-text x=75 y=2331 156×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Notificações de validade"
+  li.elementor-icon-list-item x=45 y=2356 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2356 24×24
+  span.elementor-icon-list-text x=75 y=2358 166×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Alerta de conta recorrente"
+  li.elementor-icon-list-item x=45 y=2383 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2383 24×24
+  span.elementor-icon-list-text x=75 y=2385 143×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Integração Zé Delivery"
+  li.elementor-icon-list-item x=45 y=2410 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2410 24×24
+  span.elementor-icon-list-text x=75 y=2412 267×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Desativar Produtos na Hero Desativa no Zé"
+  li.elementor-icon-list-item x=45 y=2437 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2437 24×24
+  span.elementor-icon-list-text x=75 y=2439 123×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Controle de cascos"
+  li.elementor-icon-list-item x=45 y=2464 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2464 24×24
+  span.elementor-icon-list-text x=75 y=2466 190×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Desempenho de entregadores"
+  li.elementor-icon-list-item x=45 y=2491 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2491 24×24
+  span.elementor-icon-list-text x=75 y=2493 188×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Integração com Ifood Bebidas"
+  li.elementor-icon-list-item x=45 y=2518 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2518 24×24
+  span.elementor-icon-list-text x=75 y=2520 114×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Auditoria de Ifood"
+  li.elementor-icon-list-item x=45 y=2545 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2545 24×24
+  span.elementor-icon-list-text x=75 y=2547 98×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Contas a pagar"
+  li.elementor-icon-list-item x=45 y=2572 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2572 24×24
+  span.elementor-icon-list-text x=75 y=2574 110×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Contas a receber"
+  li.elementor-icon-list-item x=45 y=2599 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2599 24×24
+  span.elementor-icon-list-text x=75 y=2601 231×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Módulo fiscal (NFC-e, NF-e e NFS-e)"
+  li.elementor-icon-list-item x=45 y=2626 297×26 pad=0px 0px 1.5px
+  svg x=45 y=2626 24×24
+  span.elementor-icon-list-text x=75 y=2628 135×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Cardápio Digital Hero"
+  li.elementor-icon-list-item x=45 y=2653 297×24
+  svg x=45 y=2653 24×24
+  span.elementor-icon-list-text x=75 y=2655 194×19 500 12.8px/19.2px Inter ls=normal cor=rgb(23, 24, 28) al=start pad=0px 0px 0px 5px "Nuvem de Documentos Fiscais"
+  a.elementor-button.elementor-button-link x=108 y=2701 174×48 bg=rgb(57, 99, 173) borda=1px rgb(57, 99, 173) raio=100px pad=14px 28px
+  span.elementor-button-text x=137 y=2716 116×18 500 14px/18.2px Inter ls=-0.16px cor=rgb(255, 255, 255) al=center "Quero este plano!"
+== 8 faq y=12765 h=1521 fundo=rgb(15, 42, 110) bgimg=none
+  div.scroll-bottom.elementor-widget-icon-box x=149 y=80 91×31 bg=rgba(255, 255, 255, 0.01) borda=1px rgb(255, 255, 255) raio=100px pad=12px 32px
+  span x=182 y=88 25×15 600 12.8px/5.12px Inter ls=normal cor=rgb(255, 255, 255) al=center "FAQ"
+  p.elementor-heading-title.elementor-size-default x=20 y=127 350×35 600 28.8px/34.56px Inter ls=normal cor=rgb(255, 255, 255) al=center "Dúvidas frequentes"
+  summary.e-n-accordion-item-title x=20 y=194 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=218 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Como funciona a integração com o Zé Delivery?"
+  svg x=334 y=227 16×15
+  summary.e-n-accordion-item-title x=20 y=285 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=309 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "A Hero integra com iFood, 99Food e Anota Aí?"
+  svg x=334 y=319 16×15
+  summary.e-n-accordion-item-title x=20 y=377 350×65 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=401 190×17 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "O sistema emite nota fiscal?"
+  svg x=334 y=402 16×15
+  summary.e-n-accordion-item-title x=20 y=452 350×65 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=476 98×17 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Quanto custa?"
+  svg x=334 y=477 16×15
+  summary.e-n-accordion-item-title x=20 y=527 350×65 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=551 140×17 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Funciona no celular?"
+  svg x=334 y=552 16×15
+  summary.e-n-accordion-item-title x=20 y=601 350×65 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=625 133×17 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "E se a internet cair?"
+  svg x=334 y=626 16×15
+  summary.e-n-accordion-item-title x=20 y=676 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=700 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Tem maquininha de cartão integrada (TEF) e Pix?"
+  svg x=334 y=710 16×15
+  summary.e-n-accordion-item-title x=20 y=768 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=792 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Consigo controlar os cascos pelo sistema?"
+  svg x=334 y=801 16×15
+  summary.e-n-accordion-item-title x=20 y=859 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=883 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Como funciona o controle de entregadores?"
+  svg x=334 y=893 16×15
+  summary.e-n-accordion-item-title x=20 y=951 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=975 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Tenho cardápio digital próprio? Paga comissão?"
+  svg x=334 y=984 16×15
+  summary.e-n-accordion-item-title x=20 y=1043 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=1067 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Quanto tempo leva para começar a usar o sistema?"
+  svg x=334 y=1076 16×15
+  summary.e-n-accordion-item-title x=20 y=1134 350×65 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=1158 278×17 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Como passo meus produtos para a Hero?"
+  svg x=334 y=1159 16×15
+  summary.e-n-accordion-item-title x=20 y=1209 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=1233 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "O sistema funciona para delivery de bebidas pequeno?"
+  svg x=334 y=1242 16×15
+  summary.e-n-accordion-item-title x=20 y=1301 350×82 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=1325 284×34 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "E se minha equipe não souber usar tecnologia?"
+  svg x=334 y=1334 16×15
+  summary.e-n-accordion-item-title x=20 y=1392 350×65 bg=rgb(255, 255, 255) raio=8px pad=24px 20px
+  div.e-n-accordion-item-title-text x=40 y=1416 179×17 600 14px/16.8px Inter ls=normal cor=rgb(0, 0, 0) al=start "Como funciona o suporte?"
+  svg x=334 y=1417 16×15
+  li.elementor-icon-list-item.elementor-inline-item x=-210 y=1399 578×200
+  span.elementor-icon-list-text x=-210 y=1399 578×200 600 200px/200px "Space Ranger" ls=normal cor=rgba(255, 255, 255, 0.05) al=center "HERO"
+  li.elementor-icon-list-item.elementor-inline-item x=374 y=1399 578×200
+  span.elementor-icon-list-text x=374 y=1399 578×200 600 200px/200px "Space Ranger" ls=normal cor=rgba(255, 255, 255, 0.05) al=center "HERO"
+  li.elementor-icon-list-item.elementor-inline-item x=958 y=1399 578×200
+  span.elementor-icon-list-text x=958 y=1399 578×200 600 200px/200px "Space Ranger" ls=normal cor=rgba(255, 255, 255, 0.05) al=center "HERO"
+  li.elementor-icon-list-item.elementor-inline-item x=1542 y=1399 578×200
+  span.elementor-icon-list-text x=1542 y=1399 578×200 600 200px/200px "Space Ranger" ls=normal cor=rgba(255, 255, 255, 0.05) al=center "HERO"
+  svg x=112 y=0 167×42
+== 9 consultor y=14286 h=932 fundo=rgb(255, 255, 255) bgimg=none
+  div.e-con-full.e-flex x=20 y=48 350×836 bg=rgb(15, 42, 110) raio=24px pad=32px 20px
+  img.attachment-full.size-full x=108 y=80 174×33 src=https://herosistemas.com.br/wp-content/uploads/2025/12/logo-cta.svg
+  div.elementor-image-box-title x=40 y=135 310×53 700 24px/26.4px Inter ls=normal cor=rgb(255, 255, 255) al=center "Ainda tem dúvida? Fale com um consultor agora"
+  p.elementor-image-box-description x=40 y=196 310×59 400 14px/19.6px Inter ls=-0.16px cor=rgb(255, 255, 255) al=center "Nosso time conhece a fundo a operação de delivery de bebidas"
+  div.e-con-full.e-flex x=40 y=287 310×565 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.09) raio=24px pad=32px 20px
+  div.elementor-image-box-title x=61 y=320 268×79 700 24px/26.4px Inter ls=normal cor=rgb(0, 0, 0) al=center "Veja como a Hero pode"
+  span.destaque x=105 y=344 179×55 700 24px/26.4px Inter ls=normal cor=rgb(57, 99, 173) al=center "funcionar no seu delivery"
+  p.elementor-image-box-description x=61 y=406 268×63 400 14px/21px Inter ls=0.4px cor=rgb(118, 121, 136) al=center "Sem compromisso. Um consultor entra em contato para entender"
+  div.elementor-widget__width-inherit.elementor-widget-mobile__width-inherit x=61 y=489 268×274 bg=rgb(255, 255, 255) raio=24px
+  input.elementor-field.elementor-size-sm x=61 y=489 268×40 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.17) raio=4px pad=8px 16px
+  input.elementor-field.elementor-size-sm x=61 y=540 268×40 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.17) raio=4px pad=8px 16px
+  input.elementor-field.elementor-size-sm x=61 y=591 268×40 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.17) raio=4px pad=8px 16px
+  input.elementor-field.elementor-size-sm x=61 y=642 268×40 bg=rgb(255, 255, 255) borda=1px rgba(64, 113, 210, 0.17) raio=4px pad=8px 16px
+  button.elementor-button.elementor-size-sm x=61 y=705 268×58 bg=rgb(249, 115, 22) raio=6px pad=20px 16px
+  span.elementor-button-text x=95 y=725 200×18 500 16px/17.6px Inter ls=normal cor=rgb(255, 255, 255) al=center "Agendar demonstração →"
+  p.elementor-heading-title.elementor-size-default x=61 y=773 268×46
+  a x=70 y=773 249×46 400 12.8px/15.36px Inter ls=normal cor=rgb(118, 121, 136) al=center "Usaremos seus dados para responder ao seu pedido e organizar"
