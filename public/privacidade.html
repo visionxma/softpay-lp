@@ -5,11 +5,11 @@
     <meta charset="UTF-8" />
     <!-- Consentimento (LGPD). Ligue trocando false por true — aqui e em
          tools/template.py. Desligado, nada muda: consentimento.js sai na
-         primeira linha. Ligado, o GTM sobe em modo negado (Consent Mode v2) e o
-         Pixel fica com consent revoke até o visitante aceitar. -->
+         primeira linha. Ligado, a estatística anônima (analytics_storage) mede
+         desde a abertura; publicidade e Pixel ficam negados até o Ok (07/12/2026). -->
     <script>window.SOFTPAY_CONSENTIMENTO=true;if(window.SOFTPAY_CONSENTIMENTO){window.dataLayer=window.dataLayer||[];
     window.gtag=function(){window.dataLayer.push(arguments)};gtag('consent','default',{ad_storage:'denied',
-    ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500})}</script>
+    ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',wait_for_update:500})}</script>
 
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -193,6 +193,7 @@
                 <h2>10. Cookies</h2>
                 <p>Utilizamos cookies essenciais para autenticação e funcionamento do sistema, além de cookies analíticos para entender o uso da plataforma.</p>
                 <p>Neste site também usamos tecnologias de medição e publicidade fornecidas por terceiros: o <strong>Google Tag Manager</strong>, que carrega as ferramentas de análise do Google, e o <strong>Pixel da Meta</strong> (Facebook e Instagram). Elas registram informações como páginas visitadas, origem do acesso e interações com a página, e servem para medir o desempenho das nossas campanhas e exibir anúncios a quem já demonstrou interesse no SoftPay. Esse tratamento não envolve os dados que você cadastra dentro do sistema.</p>
+                <p>A estatística anônima de uso do site (Google Analytics 4 e o mapa de cliques e de rolagem do <strong>Microsoft Clarity</strong>) roda desde a abertura da página por legítimo interesse (LGPD, art. 7º, IX), para melhorarmos o site; para recusar, toque em “Recusar” no aviso de medição ou em <a href="#cookies" data-cookies>preferências de cookies</a>, e a escolha fica guardada no seu aparelho. Os cookies de publicidade só são usados depois do seu “Ok”.</p>
                 <p>Você pode recusar ou apagar esses cookies nas configurações do seu navegador, ajustar as preferências de anúncios diretamente em <a href="https://myadcenter.google.com" target="_blank" rel="noopener noreferrer">myadcenter.google.com</a> e nas configurações de anúncios da Meta, ou usar extensões de bloqueio. Os cookies essenciais não podem ser desativados sem prejudicar o funcionamento do sistema.</p>
                 <p>Neste site você pode rever a sua escolha a qualquer momento em <a href="#cookies" data-cookies>preferências de cookies</a>, sem custo e sem precisar falar conosco.</p>
             </section>
@@ -248,7 +249,7 @@
         </div>
     </div>
     <script src="/rastreio.js?v=7083ed6954" defer></script>
-    <script src="/consentimento.js?v=252ae1e831" defer></script>
+    <script src="/consentimento.js?v=0e239acd9a" defer></script>
 </body>
 
 </html>

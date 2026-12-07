@@ -1,17 +1,18 @@
-/* Consentimento de cookies (LGPD) — pronto, desligado por padrão.
+/* Aviso de medição (LGPD) — mede sempre, com opção de recusar (07/12/2026).
  *
- * Para ligar: troque `false` por `true` no bloco SOFTPAY_CONSENTIMENTO que está
- * no <head> de cada página (e em tools/template.py, para as geradas).
+ * Ordem do Victor (07/12/2026): a estatística não pode depender do aceite,
+ * porque quase ninguém aceita. Desde então:
+ *   - a estatística anônima (GA4 e Microsoft Clarity) roda desde a abertura,
+ *     por legítimo interesse (LGPD art. 7º, IX): o <head> sobe com
+ *     analytics_storage 'granted' e o Clarity carrega aqui sem esperar clique;
+ *   - publicidade (ad_storage, ad_user_data, ad_personalization e o Pixel da
+ *     Meta) continua NEGADA até o "Ok" — o GTM do gestor de tráfego
+ *     (GTM-MCJHLF3Q) não mudou, só o consent default do site;
+ *   - "Recusar" desliga tudo: analytics_storage 'denied', clarity('consent',
+ *     false) e Pixel em revoke. A escolha fica guardada no aparelho.
  *
- * Enquanto está desligado este arquivo sai na primeira linha: nenhum banner,
- * nenhum estilo, nenhum listener. O site se comporta exatamente como antes.
- *
- * Por que desligado: ligar muda o que o gestor de tráfego mede. Com o
- * consentimento exigido, o Google Tag Manager sobe em modo negado (Consent Mode
- * v2: pings sem cookie) e o Pixel da Meta fica com `consent: revoke` até o
- * visitante aceitar — quem recusar deixa de ser atribuído à campanha. Isso é
- * decisão de negócio, e precisa ser combinada com o Érick antes, não descoberta
- * por ele numa queda de conversão.
+ * O bloco SOFTPAY_CONSENTIMENTO no <head> de cada página (e em
+ * tools/template.py) liga este arquivo; com ele em false, nada roda.
  */
 (function () {
     'use strict';
@@ -25,13 +26,9 @@
     var CHAVE = 'softpay-consentimento';
     var POLITICA = '/privacidade';
 
-    // Microsoft Clarity — mapa de calor e gravação de sessão. Cole aqui o ID do
-    // projeto (Configurações → Setup, o código dentro de clarity("set", ...)).
-    // Vazio: não carrega nada.
-    //
-    // Fica AQUI, e não no <head>, de propósito: gravação de sessão é cookie não
-    // essencial, então só pode subir depois do aceite. Quem recusa nunca é
-    // gravado.
+    // Microsoft Clarity — mapa de calor e gravação de sessão (anônima). Cole
+    // aqui o ID do projeto (Configurações → Setup). Vazio: não carrega nada.
+    // Sobe na abertura da página; só quem clicou em "Recusar" não é gravado.
     var CLARITY = 'ym1ookdh28';
 
     function lido() {
@@ -43,6 +40,9 @@
 
     function gtag() { (window.dataLayer = window.dataLayer || []).push(arguments); }
 
+    // "Ok" libera também a publicidade; "Recusar" desliga estatística e
+    // publicidade. Sem escolha, vale o default do <head>: estatística ligada,
+    // publicidade negada.
     function aplica(aceitou) {
         var v = aceitou ? 'granted' : 'denied';
         gtag('consent', 'update', {
@@ -50,20 +50,26 @@
         });
         if (typeof window.fbq === 'function') window.fbq('consent', aceitou ? 'grant' : 'revoke');
         window.dataLayer.push({ event: 'consentimento', consentimento_escolha: aceitou ? 'aceito' : 'recusado' });
-        if (aceitou) sobeClarity();
+        if (aceitou) sobeClarity(); else paraClarity();
     }
 
-    // Carrega uma vez só. Quem aceita, recusa e aceita de novo na mesma aba não
-    // pode acabar com dois gravadores na página.
+    // Carrega uma vez só. Quem recusa e depois dá "Ok" na mesma aba não pode
+    // acabar com dois gravadores na página: religa o que já está no ar.
     var clarityNoAr = false;
     function sobeClarity() {
-        if (!CLARITY || clarityNoAr) return;
+        if (!CLARITY) return;
+        if (clarityNoAr) { try { window.clarity('consent'); } catch (e) {} return; }
         clarityNoAr = true;
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
             t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
             y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
         })(window, document, 'clarity', 'script', CLARITY);
+    }
+    function paraClarity() {
+        if (clarityNoAr && typeof window.clarity === 'function') {
+            try { window.clarity('consent', false); } catch (e) {}
+        }
     }
 
     var ESTILO = [
@@ -112,6 +118,9 @@
         aplica(escolha === 'aceito');
         return;
     }
+    // Ainda sem escolha: a estatística anônima já roda (default 'granted' no
+    // <head>) e o Clarity sobe agora, sem esperar clique.
+    sobeClarity();
 
 
     function monta() {
@@ -125,16 +134,15 @@
         var barra = document.createElement('div');
         barra.className = 'co-barra';
         barra.setAttribute('role', 'region');
-        barra.setAttribute('aria-label', 'Aviso de cookies');
+        barra.setAttribute('aria-label', 'Aviso de medição');
         barra.dataset.visivel = 'nao';
         barra.innerHTML =
             '<div class="co-caixa">' +
-              '<p class="co-texto">Usamos cookies de medição e publicidade para entender como o site é usado ' +
-              'e mostrar o SoftPay a quem já demonstrou interesse. Os essenciais, que fazem a página funcionar, ' +
-              'continuam ativos. <a href="' + POLITICA + '">Política de Privacidade</a>.</p>' +
+              '<p class="co-texto">Usamos medição anônima para melhorar o site. Com “Ok”, também medimos ' +
+              'nossos anúncios. <a href="' + POLITICA + '">Política de Privacidade</a>.</p>' +
               '<div class="co-acoes">' +
-                '<button type="button" class="co-btn co-btn--nao" data-co="nao">Só os essenciais</button>' +
-                '<button type="button" class="co-btn co-btn--sim" data-co="sim">Aceitar</button>' +
+                '<button type="button" class="co-btn co-btn--nao" data-co="nao">Recusar</button>' +
+                '<button type="button" class="co-btn co-btn--sim" data-co="sim">Ok</button>' +
               '</div>' +
             '</div>';
         document.body.appendChild(barra);
