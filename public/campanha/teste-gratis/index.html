@@ -4,9 +4,9 @@
     <meta charset="utf-8">
     <script>document.documentElement.classList.add('js-ok')</script>
     <!-- Medição do SoftPay (a mesma da home): consentimento, GTM e Pixel. -->
-    <script>window.SOFTPAY_CONSENTIMENTO=true;if(window.SOFTPAY_CONSENTIMENTO){window.dataLayer=window.dataLayer||[];
-    window.gtag=function(){window.dataLayer.push(arguments)};gtag('consent','default',{ad_storage:'denied',
-    ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',wait_for_update:500})}</script>
+    <script>window.SOFTPAY_CONSENTIMENTO=true;try{window.SOFTPAY_RECUSOU=localStorage.getItem('softpay-consentimento')==='recusado'}catch(e){}
+    window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};
+    (function(v){gtag('consent','default',{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v,wait_for_update:500})})(window.SOFTPAY_RECUSOU?'denied':'granted')</script>
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
@@ -27,7 +27,7 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    if (window.SOFTPAY_CONSENTIMENTO) fbq('consent', 'revoke');
+    if (window.SOFTPAY_RECUSOU) fbq('consent', 'revoke');
     fbq('init', '1476552610693219');
     fbq('init', '26424939163836170');
     fbq('track', 'PageView');
@@ -433,7 +433,7 @@
     </div>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCJHLF3Q" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <script src="/rastreio.js?v=7083ed6954" defer></script>
-    <script src="/consentimento.js?v=0e239acd9a" defer></script>
+    <script src="/consentimento.js?v=108ae35d5d" defer></script>
     <script src="softpay-clone.js?v=ec662fd7fc" defer></script>
   </body>
 </html>
