@@ -202,11 +202,11 @@ def render(*, slug, title, description, h1, intro, blocks, faq=None, figura=None
     <meta charset="UTF-8" />
     <!-- Consentimento (LGPD). Ligue trocando false por true — aqui e em
          tools/template.py. Desligado, nada muda: consentimento.js sai na
-         primeira linha. Ligado, o GTM sobe em modo negado (Consent Mode v2) e o
-         Pixel fica com consent revoke até o visitante aceitar. -->
+         primeira linha. Ligado, a estatística anônima (analytics_storage) mede
+         desde a abertura; publicidade e Pixel ficam negados até o Ok (07/12/2026). -->
     <script>window.SOFTPAY_CONSENTIMENTO=true;if(window.SOFTPAY_CONSENTIMENTO){window.dataLayer=window.dataLayer||[];
     window.gtag=function(){window.dataLayer.push(arguments)};gtag('consent','default',{ad_storage:'denied',
-    ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500})}</script>
+    ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',wait_for_update:500})}</script>
 
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
