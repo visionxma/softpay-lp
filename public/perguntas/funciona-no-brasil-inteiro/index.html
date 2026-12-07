@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8" />
     <!-- Consentimento (LGPD). Ligue trocando false por true — aqui e em
-         tools/template.py. Desligado, nada muda: consentimento.js sai na
-         primeira linha. Ligado, a estatística anônima (analytics_storage) mede
-         desde a abertura; publicidade e Pixel ficam negados até o Ok (07/12/2026). -->
-    <script>window.SOFTPAY_CONSENTIMENTO=true;if(window.SOFTPAY_CONSENTIMENTO){window.dataLayer=window.dataLayer||[];
-    window.gtag=function(){window.dataLayer.push(arguments)};gtag('consent','default',{ad_storage:'denied',
-    ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',wait_for_update:500})}</script>
+         tools/template.py. Sem aviso na tela (ordem do Victor, 07/12/2026): GA4,
+         anúncios, Pixel e Clarity medem sempre; só quem aperta "Recusar a medição"
+         na Política de Privacidade (ou já recusou antes) fica de fora. -->
+    <script>window.SOFTPAY_CONSENTIMENTO=true;try{window.SOFTPAY_RECUSOU=localStorage.getItem('softpay-consentimento')==='recusado'}catch(e){}
+    window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};
+    (function(v){gtag('consent','default',{ad_storage:v,ad_user_data:v,ad_personalization:v,analytics_storage:v,wait_for_update:500})})(window.SOFTPAY_RECUSOU?'denied':'granted')</script>
 
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -233,7 +233,7 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    if (window.SOFTPAY_CONSENTIMENTO) fbq('consent', 'revoke');
+    if (window.SOFTPAY_RECUSOU) fbq('consent', 'revoke');
     fbq('init', '1476552610693219');
     fbq('init', '26424939163836170');
     fbq('track', 'PageView');
@@ -525,7 +525,7 @@
 
     <script src="/efeitos.js?v=abccf17da1" defer></script>
     <script src="/rastreio.js?v=7083ed6954" defer></script>
-    <script src="/consentimento.js?v=0e239acd9a" defer></script>
+    <script src="/consentimento.js?v=108ae35d5d" defer></script>
 </body>
 
 </html>

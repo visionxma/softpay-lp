@@ -242,12 +242,17 @@ no sistema e no banco: fica como sugestão até o Victor autorizar.
 2. **GA4 e GTM não existem no aplicativo** — medido: `dataLayer` inexistente,
    nenhum contêiner. O funil do GA4 morre na fronteira dos domínios.
    **Depende dos sócios.**
-3. **Consentimento (LGPD).** Está pronto e desligado —
-   `window.SOFTPAY_CONSENTIMENTO` no `<head>`. Ligar reduz a conversão
-   atribuída: quem recusar sai da atribuição. **Decisão dos sócios + gestor.**
+3. **Consentimento (LGPD): sem aviso na tela (07/12/2026).** Ordem do Victor:
+   o aviso de cookies saiu dos sites. O `<head>` sobe com o consent default
+   `granted` nos quatro (analytics_storage, ad_storage, ad_user_data,
+   ad_personalization) e o Pixel e o Clarity medem sempre. A recusa mora na
+   Política de Privacidade (botão **Recusar a medição**, `consentimento.js`):
+   guarda `recusado` em `localStorage` (`softpay-consentimento`) e vale nas
+   visitas seguintes (default `denied`, Pixel em revoke, Clarity desligado). O
+   contêiner GTM-MCJHLF3Q não foi mexido.
 4. **Mapa de calor: no ar.** Microsoft Clarity, projeto `ym1ookdh28`, conta
-   `visionxma@gmail.com`. Carrega **só depois do aceite de cookies** — gravação
-   de sessão é cookie não essencial. Numa home de **19,3 telas no celular** é o
+   `visionxma@gmail.com`. Carrega desde a abertura da página (só quem recusou a
+   medição na Política de Privacidade não é gravado). Numa home de **19,3 telas no celular** é o
    que responde onde o tráfego pago para de rolar.
 
 ## Como conferir sem sujar o relatório
